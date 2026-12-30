@@ -72,8 +72,8 @@ export const SVGLine = () => {
           y2="-28.6843"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stopColor="#662FDA" />
-          <stop offset="1" stopColor="#5720CB" />
+          <stop stopColor="#1E39D6" />
+          <stop offset="1" stopColor="#121CA4" />
         </linearGradient>
         <radialGradient
           id="paint1_radial_1930_1119"
@@ -83,8 +83,8 @@ export const SVGLine = () => {
           gradientUnits="userSpaceOnUse"
           gradientTransform="translate(1.19333 7.45342) rotate(21.2064) scale(16.1503 188.627)"
         >
-          <stop stopColor="#8C66FF" />
-          <stop offset="1" stopColor="#8C66FF" stopOpacity="0" />
+          <stop stopColor="#8FA0EC" />
+          <stop offset="1" stopColor="#8FA0EC" stopOpacity="0" />
         </radialGradient>
       </defs>
     </svg>
@@ -404,7 +404,7 @@ export const MenuComponent: FC<
                 : continueIntegration(integration)
             }
           >
-            <div className="bg-red-500 w-[15px] h-[15px] rounded-full -start-[7px] top-[5px] absolute z-[200] text-[10px] flex justify-center items-center">
+            <div className="bg-red-500 w-[15px] h-[15px] rounded-full -start-[7px] top-[5px] absolute z-[200] text-[11px] flex justify-center items-center">
               !
             </div>
             <div className="bg-primary/60 w-[39px] h-[46px] start-0 top-0 absolute rounded-full z-[199]" />
@@ -412,7 +412,7 @@ export const MenuComponent: FC<
         )}
         {!!suggestedFeatures('calendar', integration).length && (
           <div
-            className="bg-amber-600 text-white font-bold w-[15px] h-[15px] rounded-full -start-[7px] top-[5px] absolute z-[200] text-[10px] flex justify-center items-center cursor-pointer"
+            className="bg-amber-600 text-white font-bold w-[15px] h-[15px] rounded-full -start-[7px] top-[5px] absolute z-[200] text-[11px] flex justify-center items-center cursor-pointer"
             data-tooltip-id="tooltip"
             data-tooltip-content={t(
               'reconnect_suggested',
@@ -503,7 +503,7 @@ export const LaunchesComponent = () => {
   const [reload, setReload] = useState(false);
   const [collapseMenu, setCollapseMenu] = useCookie('collapseMenu', '0');
   const [channelsOpen, setChannelsOpen] = useState(false);
-  const [mode] = useCookie('mode', 'dark');
+  const [mode] = useCookie('mode', 'light');
   const { isLoading, data: integrations, mutate } = useIntegrationList();
 
   const totalNonDisabledChannels = useMemo(() => {

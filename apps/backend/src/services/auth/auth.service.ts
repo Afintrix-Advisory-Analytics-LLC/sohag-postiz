@@ -102,8 +102,8 @@ export class AuthService {
         const obj = { addedOrg, jwt: await this.jwt(create.users[0].user) };
         await this._emailService.sendEmailSync(
           body.email,
-          'Activate your account',
-          `Click <a href="${process.env.FRONTEND_URL}/auth/activate/${obj.jwt}">here</a> to activate your account`
+          'Activate Your Account',
+          `<span data-account=""></span><p>An account has been created for you. Use the button below to activate it.</p><p><a href="${process.env.FRONTEND_URL}/auth/activate/${obj.jwt}">Activate Account</a></p><p>If you did not expect this email, you can ignore it.</p>`
         );
         return obj;
       }
@@ -340,8 +340,8 @@ export class AuthService {
 
     await this._emailService.sendEmailSync(
       user.email,
-      'Reset your password',
-      `You have requested to reset your password. <br />Click <a href="${process.env.FRONTEND_URL}/auth/forgot/${resetValues}">here</a> to reset your password<br />The link will expire in 20 minutes`
+      'Reset Your Password',
+      `<span data-account=""></span><p>We received a request to reset your password. Use the button below to choose a new one.</p><p><a href="${process.env.FRONTEND_URL}/auth/forgot/${resetValues}">Reset Password</a></p><p>The link expires in 20 minutes. If you did not request this, you can ignore this email.</p>`
     );
   }
 
@@ -358,18 +358,20 @@ export class AuthService {
 
     const format = (timeZone: string) =>
       new Intl.DateTimeFormat('en-US', {
-        year: 'numeric',
-        month: 'short',
-        day: 'numeric',
+        year: '2-digit',
+        month: '2-digit',
+        day: '2-digit',
         hour: 'numeric',
         minute: '2-digit',
         timeZone,
-        timeZoneName: 'short',
-      }).format(expires.toDate());
+      })
+        .format(expires.toDate())
+        .replace(',', '')
+        .replace(/\s*([AP])M$/, (_, half) => `${half.toLowerCase()}m`);
 
     let validUntil: string;
     try {
-      validUntil = format(user.timezoneName || 'UTC');
+      validUntil = format('America/New_York');
     } catch {
       // an unknown stored time zone name
       validUntil = format('UTC');
@@ -377,8 +379,8 @@ export class AuthService {
 
     await this._emailService.sendEmailSync(
       user.email,
-      'Confirm your account deletion',
-      `You have asked us to delete your account (${user.email}).<br />To confirm, log in to this account and open <a href="${process.env.FRONTEND_URL}/delete-account/${token}">this link</a>, then click Delete Account.<br />This deletion link is valid until ${validUntil}. If it has expired, you can delete your account yourself from Settings in the app, or contact support for a new deletion link.<br />If you did not ask for this, you can ignore this email.`
+      'Confirm Your Account Deletion',
+      `<span data-account=""></span><p>You asked us to delete your account (${user.email}).</p><p>To confirm, sign in to this account, open the page below, and select Delete Account.</p><p><a href="${process.env.FRONTEND_URL}/delete-account/${token}">Review Account Deletion</a></p><p>This link is valid until ${validUntil}. If it has expired, you can delete your account from Settings, or contact support for a new link.</p><p>If you did not ask for this, you can ignore this email.</p>`
     );
   }
 
@@ -498,8 +500,8 @@ export class AuthService {
 
     await this._emailService.sendEmailSync(
       user.email,
-      'Activate your account',
-      `Click <a href="${process.env.FRONTEND_URL}/auth/activate/${jwt}">here</a> to activate your account`
+      'Activate Your Account',
+      `<span data-account=""></span><p>An account has been created for you. Use the button below to activate it.</p><p><a href="${process.env.FRONTEND_URL}/auth/activate/${jwt}">Activate Account</a></p><p>If you did not expect this email, you can ignore it.</p>`
     );
 
     return true;

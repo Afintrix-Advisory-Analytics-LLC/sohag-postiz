@@ -7,6 +7,7 @@ import { useVariables } from '@gitroom/react/helpers/variable.context';
 import { LoadingComponent } from '@gitroom/frontend/components/layout/loading';
 import { setCookie } from '@gitroom/frontend/components/layout/layout.context';
 import { Button } from '@gitroom/react/form/button';
+import { newDayjs } from '@gitroom/frontend/components/layout/set.timezone';
 import { useConfirmDeleteAccount } from '@gitroom/frontend/components/settings/delete-account.component';
 
 // Mounted only for a signed-in visitor: the confirmation loads the account info
@@ -128,10 +129,7 @@ export const DeleteAccountLink: FC<{ token: string; logged: boolean }> = ({
                 'deletion_link_valid_until',
                 'This deletion link is valid until {{date}}. If it has expired, you can delete your account yourself from Settings in the app, or contact support for a new deletion link.',
                 {
-                  date: new Date(expires).toLocaleString(undefined, {
-                    dateStyle: 'medium',
-                    timeStyle: 'short',
-                  }),
+                  date: newDayjs(expires).format('MM/DD/YY h:mma'),
                   interpolation: { escapeValue: false },
                 }
               )}

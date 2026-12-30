@@ -9,6 +9,7 @@ import { useIntegrationList } from '@gitroom/frontend/components/launches/helper
 import { useSWRConfig } from 'swr';
 import clsx from 'clsx';
 import { PlatformIcon } from '@gitroom/frontend/components/ui/platform.icon.component';
+import { newDayjs } from '@gitroom/frontend/components/layout/set.timezone';
 
 interface DebugPostData {
   type: string;
@@ -189,7 +190,7 @@ export const ImportDebugPostModal: FC<{ close: () => void }> = ({ close }) => {
                 <span className="font-[500]">
                   {t('original_date', 'Original Date')}:
                 </span>{' '}
-                {new Date(parsed._debug.originalPublishDate).toLocaleString()}
+                {newDayjs(parsed._debug.originalPublishDate).format('MM/DD/YY h:mma')}
               </div>
             </div>
           </div>

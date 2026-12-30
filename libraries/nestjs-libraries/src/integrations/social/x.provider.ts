@@ -385,7 +385,7 @@ export class XProvider extends SocialAbstract implements SocialProvider {
 
   @Plug({
     identifier: 'x-autoPlugPost',
-    title: 'Auto plug post',
+    title: 'Auto Plug Post',
     disabled: !!process.env.DISABLE_X_ANALYTICS,
     description:
       'When a post reached a certain number of likes, add another post to it so you followers get a notification about your promotion',

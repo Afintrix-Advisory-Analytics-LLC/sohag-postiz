@@ -33,7 +33,7 @@ export async function streakWorkflow({
       await sendEmailAsync(
         user.user.email,
         'Streak Reminder',
-        '<p>You are about to lose your streak in two hours! schedule a post now to keep it!</p>',
+        '<p>Your posting streak ends in two hours. Schedule a post now to keep it.</p>',
         'bottom'
       );
     }

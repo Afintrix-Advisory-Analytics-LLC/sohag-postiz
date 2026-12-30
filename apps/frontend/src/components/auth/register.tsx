@@ -166,10 +166,10 @@ export function RegisterAfter({
   };
   return (
     <FormProvider {...form}>
-      <form className="flex-1 flex" onSubmit={form.handleSubmit(onSubmit)}>
+      <form className="afx-a-card" onSubmit={form.handleSubmit(onSubmit)}>
         <div className="flex flex-col flex-1">
           <div>
-            <h1 className="text-[40px] font-[500] -tracking-[0.8px] text-start cursor-pointer">
+            <h1 className="text-[28px] font-[600]">
               {t('sign_up', 'Sign Up')}
             </h1>
           </div>
@@ -239,7 +239,7 @@ export function RegisterAfter({
                 )}
                 &nbsp;
                 <a
-                  href={`https://postiz.com/terms`}
+                  href={`https://afintrix.com/terms-of-service-policy/`}
                   className="underline hover:font-bold"
                   rel="nofollow"
                 >
@@ -248,7 +248,7 @@ export function RegisterAfter({
                 &nbsp;
                 {t('and', 'and')}&nbsp;
                 <a
-                  href={`https://postiz.com/privacy`}
+                  href={`https://afintrix.com/privacy-policy-and-data-use-disclaimer/`}
                   rel="nofollow"
                   className="underline hover:font-bold"
                 >

@@ -66,3 +66,11 @@ apps/frontend/public/g.js
 apps/frontend/public/f.js
 apps/frontend/public/x.js
 apps/frontend/public/l.js
+
+# Passwords and keys: see .env.example
+*.env
+.env.*
+!.env.example
+!.env.compose.example
+*.pem
+*.key

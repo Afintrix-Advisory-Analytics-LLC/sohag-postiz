@@ -162,7 +162,7 @@ export const StarsAndForks: FC<StarsAndForksInterface> = (props) => {
                   date={
                     p === 0 ? props.trending.last : props.trending.predictions
                   }
-                  format="DD MMM YYYY"
+                  format="MM/DD/YY"
                 />
               </div>
               <div>
@@ -178,7 +178,7 @@ export const StarsAndForks: FC<StarsAndForksInterface> = (props) => {
                   date={
                     p === 0 ? props.trending.last : props.trending.predictions
                   }
-                  format="HH:mm"
+                  format="h:mma"
                 />
               </div>
             </div>

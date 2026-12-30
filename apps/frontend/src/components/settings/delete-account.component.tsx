@@ -43,12 +43,12 @@ export const useConfirmDeleteAccount = () => {
       info?.hasSubscription && info?.hasAdditionalMembers
         ? t(
             'delete_account_confirm_subscription_members',
-            'Your account, organizations, channels and posts will be deleted, your subscription will be cancelled and the additional team members will be removed from your organization. This action cannot be undone, are you sure?'
+            'Your account, organizations, channels and posts will be deleted, your subscription will be canceled and the additional team members will be removed from your organization. This action cannot be undone, are you sure?'
           )
         : info?.hasSubscription
         ? t(
             'delete_account_confirm_subscription',
-            'Your account, organizations, channels and posts will be deleted and your subscription will be cancelled. This action cannot be undone, are you sure?'
+            'Your account, organizations, channels and posts will be deleted and your subscription will be canceled. This action cannot be undone, are you sure?'
           )
         : info?.hasAdditionalMembers
         ? t(

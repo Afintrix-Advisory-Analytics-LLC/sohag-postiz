@@ -1,4 +1,7 @@
 import { ReactNode } from 'react';
+import { PublicFrame } from '@gitroom/frontend/components/afintrix/public.frame';
+
+export const metadata = { title: 'Connect Channel - Afintrix' };
 
 export default async function IntegrationLayout({
   children,
@@ -6,8 +9,6 @@ export default async function IntegrationLayout({
   children: ReactNode;
 }) {
   return (
-    <div className="bg-[#0B0A0A] flex flex-1 min-h-screen w-screen">
-      {children}
-    </div>
+    <PublicFrame>{children}</PublicFrame>
   );
 }

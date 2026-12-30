@@ -5,6 +5,13 @@ module.exports = {
   theme: {
     extend: {
       colors: {
+        red: { 300: '#E8776B', 400: '#C0392B', 500: '#C0392B', 600: '#C0392B', 700: '#C0392B', 800: '#C0392B' },
+        green: { 400: '#15803D', 500: '#15803D', 700: '#15803D' },
+        amber: { 400: '#B45309', 500: '#B45309', 600: '#B45309' },
+        orange: { 400: '#B77F27', 500: '#B77F27' },
+        yellow: { 600: '#B45309' },
+        blue: { 500: '#1E39D6', 600: '#1E39D6', 700: '#121CA4' },
+        purple: { 700: '#121CA4' },
         primary: 'var(--color-primary)',
         secondary: 'var(--color-secondary)',
         textColor: 'var(--new-btn-text)',
@@ -128,7 +135,7 @@ module.exports = {
         loginBg: 'url(/auth/bg-login.png)',
       },
       fontFamily: {
-        sans: ['Helvetica Neue'],
+        sans: ['var(--ax-font-body)'],
       },
       animation: {
         fade: 'fadeOut 0.5s ease-in-out',

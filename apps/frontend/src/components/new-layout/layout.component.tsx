@@ -24,7 +24,6 @@ import { MediaSettingsLayout } from '@gitroom/frontend/components/launches/helpe
 import { Toaster } from '@gitroom/react/toaster/toaster';
 import { ShowPostSelector } from '@gitroom/frontend/components/post-url-selector/post.url.selector';
 import { NewSubscription } from '@gitroom/frontend/components/layout/new.subscription';
-import { Support } from '@gitroom/frontend/components/layout/support';
 import { ContinueProvider } from '@gitroom/frontend/components/layout/continue.provider';
 import { ContextWrapper } from '@gitroom/frontend/components/layout/user.context';
 import { CopilotKit } from '@copilotkit/react-core';
@@ -34,7 +33,6 @@ import { AnnouncementBanner } from '@gitroom/frontend/components/layout/announce
 import { Title } from '@gitroom/frontend/components/layout/title';
 import { TopMenu } from '@gitroom/frontend/components/layout/top.menu';
 import { LanguageComponent } from '@gitroom/frontend/components/layout/language.component';
-import { ChromeExtensionComponent } from '@gitroom/frontend/components/layout/chrome.extension.component';
 import NotificationComponent from '@gitroom/frontend/components/notifications/notification.component';
 import { OrganizationSelector } from '@gitroom/frontend/components/layout/organization.selector';
 import { StreakComponent } from '@gitroom/frontend/components/layout/streak.component';
@@ -111,7 +109,6 @@ export const LayoutComponent = ({ children }: { children: ReactNode }) => {
                 <>
                   <AnnouncementBanner />
                   <div className="flex-1 flex gap-[8px] mobile:gap-0">
-                    <Support />
                     {menuOpen && (
                       <div
                         className="hidden mobile:block fixed inset-0 bg-newBackdrop opacity-60 z-[490]"
@@ -175,9 +172,6 @@ export const LayoutComponent = ({ children }: { children: ReactNode }) => {
                           </div>
                           <div className="w-[1px] h-[20px] bg-blockSeparator mobile:hidden" />
                           <LanguageComponent />
-                          <div className="contents mobile:hidden">
-                            <ChromeExtensionComponent />
-                          </div>
                           <div className="w-[1px] h-[20px] bg-blockSeparator mobile:hidden" />
                           <div className="contents mobile:hidden">
                             <AttachToFeedbackIcon />
@@ -192,6 +186,9 @@ export const LayoutComponent = ({ children }: { children: ReactNode }) => {
                   </div>
                 </>
               )}
+              <footer className="afx-foot">
+                Copyright &copy; 2026 Afintrix Advisory Analytics &middot; Powered by Afintrix
+              </footer>
             </div>
           </CheckPayment>
         </MantineWrapper>

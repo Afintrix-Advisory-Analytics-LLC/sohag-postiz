@@ -1,4 +1,5 @@
 import { Resend } from 'resend';
+import { emailText } from '@gitroom/nestjs-libraries/emails/afintrix.email';
 import { EmailInterface } from '@gitroom/nestjs-libraries/emails/email.interface';
 
 const resend = new Resend(process.env.RESEND_API_KEY || 're_132');
@@ -20,6 +21,7 @@ export class ResendProvider implements EmailInterface {
       to,
       subject,
       html,
+      text: emailText(html),
       ...(replyTo && { reply_to: replyTo }),
       ...(headers && { headers }),
     });

@@ -25,7 +25,7 @@ export const EmbeddedBilling: FC<{
 }> = ({ stripe, secret, showCoupon = false, autoApplyCoupon, onSubmit }) => {
   const [saveSecret, setSaveSecret] = useState(secret);
   const [loading, setLoading] = useState(false);
-  const [mode, setMode] = useCookie('mode', 'dark');
+  const [mode, setMode] = useCookie('mode', 'light');
 
   useEffect(() => {
     modeEmitter.on('mode', (value) => {
@@ -63,7 +63,7 @@ export const EmbeddedBilling: FC<{
           elementsOptions: {
             appearance: {
               variables: {
-                colorText: mode === 'dark' ? '#ffffff' : '#0e0e0e',
+                colorText: mode === 'dark' ? '#ffffff' : '#0c101a',
                 borderRadius: '8px',
                 colorBackground: mode === 'dark' ? '#1E1E1E' : '#FFFFFF',
               },
@@ -215,7 +215,7 @@ const PriceBreakdown: FC = () => {
   const dueToday = checkout?.total?.total?.amount || '$0.00';
   const nextBillingTotal = recurring?.dueNext?.total?.amount;
   const nextBillingDate = recurring?.trial?.trialEnd
-    ? newDayjs(recurring.trial.trialEnd * 1000).format('MMMM D, YYYY')
+    ? newDayjs(recurring.trial.trialEnd * 1000).format('MM/DD/YY')
     : null;
   const billingInterval =
     recurring?.interval === 'month'
@@ -364,11 +364,11 @@ const AppliedCouponDisplay: FC<{
 
     if (expiresAt && typeof expiresAt === 'number') {
       const date = new Date(expiresAt * 1000);
-      return newDayjs(date).format('MMMM D, YYYY');
+      return newDayjs(date).format('MM/DD/YY');
     }
 
     if (expiresAt && typeof expiresAt === 'string') {
-      return newDayjs(expiresAt).format('MMMM D, YYYY');
+      return newDayjs(expiresAt).format('MM/DD/YY');
     }
 
     return null;
@@ -379,7 +379,7 @@ const AppliedCouponDisplay: FC<{
 
   return (
     <div className="flex flex-col gap-[8px]">
-      <div className="flex items-center gap-[12px] p-[16px] rounded-[12px] border border-[#AA0FA4]/30 bg-[#AA0FA4]/10">
+      <div className="flex items-center gap-[12px] p-[16px] rounded-[12px] border border-[#121CA4]/30 bg-[#121CA4]/10">
         <div className="flex-1">
           <div className="flex items-center gap-[8px] flex-wrap">
             <svg
@@ -388,7 +388,7 @@ const AppliedCouponDisplay: FC<{
               height="20"
               viewBox="0 0 24 24"
               fill="none"
-              stroke="#FC69FF"
+              stroke="#1E39D6"
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -396,7 +396,7 @@ const AppliedCouponDisplay: FC<{
               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
               <polyline points="22 4 12 14.01 9 11.01" />
             </svg>
-            <span className="font-[600] text-[#FC69FF]">{appliedCode}</span>
+            <span className="font-[600] text-[#1E39D6]">{appliedCode}</span>
             <span className="text-[14px] text-textColor/70">
               {t('billing_discount_applied', 'applied')}
               {discountDisplay && ` (${discountDisplay})`}
@@ -612,7 +612,7 @@ const SubmitBar: FC<{ loading: boolean }> = ({ loading }) => {
 
   return (
     <div className="animate-fadeIn h-[92px] mobile:h-auto fixed bottom-0 w-full px-[12px] pb-[12px] left-0 bg-newBgColor z-[100]">
-      <div className="w-full h-full border-t border-newColColor bg-newBgColorInner px-[80px] tablet:px-[33px] mobile:!px-[16px] flex mobile:flex-col gap-[32px] mobile:gap-[16px] justify-end items-center font-[400] text-[14px] text-[#A3A3A3] mobile:py-[16px]">
+      <div className="w-full h-full border-t border-newColColor bg-newBgColorInner px-[80px] tablet:px-[33px] mobile:!px-[16px] flex mobile:flex-col gap-[32px] mobile:gap-[16px] justify-end items-center font-[400] text-[14px] text-[#8a93a5] mobile:py-[16px]">
         {checkout.checkout.recurring?.trial?.trialEnd ? (
           <div>
             {t('billing_your_7_day_trial_is', 'Your 7-day trial is')}{' '}
@@ -624,7 +624,7 @@ const SubmitBar: FC<{ loading: boolean }> = ({ loading }) => {
             <span className="text-textColor font-[600]">
               {newDayjs(
                 checkout.checkout.recurring?.trial?.trialEnd * 1000
-              ).format('MMMM D, YYYY')}{' '}
+              ).format('MM/DD/YY')}{' '}
               —{' '}
             </span>
             <span className="text-textColor font-[600]">

@@ -695,7 +695,7 @@ export class LinkedinPageProvider
 
   @Plug({
     identifier: 'linkedin-page-autoPlugPost',
-    title: 'Auto plug post',
+    title: 'Auto Plug Post',
     description:
       'When a post reached a certain number of likes, add another post to it so you followers get a notification about your promotion',
     runEveryMilliseconds: 21600000,

@@ -12,6 +12,7 @@ import {
 import { useFetch } from '@gitroom/helpers/utils/custom.fetch';
 import { RenderAnalytics } from '@gitroom/frontend/components/platform-analytics/render.analytics';
 import dayjs from 'dayjs';
+import { newDayjs } from '@gitroom/frontend/components/layout/set.timezone';
 import { Button } from '@gitroom/react/form/button';
 import { useRouter } from 'next/navigation';
 import { useToaster } from '@gitroom/react/toaster/toaster';
@@ -218,7 +219,7 @@ export const PlatformAnalytics = () => {
                   {(integration.inBetweenSteps ||
                     integration.refreshNeeded) && (
                     <div className="absolute start-0 top-0 w-[39px] h-[46px] cursor-pointer">
-                      <div className="bg-red-500 w-[15px] h-[15px] rounded-full -start-[7px] top-[5px] absolute z-[200] text-[10px] flex justify-center items-center">
+                      <div className="bg-red-500 w-[15px] h-[15px] rounded-full -start-[7px] top-[5px] absolute z-[200] text-[11px] flex justify-center items-center">
                         !
                       </div>
                       <div className="bg-primary/60 w-[39px] h-[46px] start-0 top-0 absolute rounded-full z-[199]" />
@@ -226,7 +227,7 @@ export const PlatformAnalytics = () => {
                   )}
                   {!!suggestedFeatures('analytics', integration).length && (
                     <div
-                      className="bg-amber-600 text-white font-bold w-[15px] h-[15px] rounded-full -start-[7px] top-[5px] absolute z-[200] text-[10px] flex justify-center items-center cursor-pointer"
+                      className="bg-amber-600 text-white font-bold w-[15px] h-[15px] rounded-full -start-[7px] top-[5px] absolute z-[200] text-[11px] flex justify-center items-center cursor-pointer"
                       data-tooltip-id="tooltip"
                       data-tooltip-content={t(
                         'reconnect_suggested',
@@ -299,8 +300,8 @@ export const PlatformAnalytics = () => {
                   {currentIntegration?.name}
                 </div>
                 <div className="text-[13px] text-textItemBlur">
-                  {dayjs().subtract(keys, 'day').format('MMM D')} -{' '}
-                  {dayjs().format('MMM D, YYYY')}
+                  {newDayjs().subtract(keys, 'day').format('MM/DD/YY')} -{' '}
+                  {newDayjs().format('MM/DD/YY')}
                 </div>
               </div>
               <div className="flex p-[4px] border border-newTableBorder rounded-[8px] text-[14px] font-[500]">

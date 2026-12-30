@@ -1,4 +1,5 @@
 import { SESv2Client, SendEmailCommand } from '@aws-sdk/client-sesv2';
+import { emailText } from '@gitroom/nestjs-libraries/emails/afintrix.email';
 import { EmailInterface } from '@gitroom/nestjs-libraries/emails/email.interface';
 
 // Without SES_ACCESS_KEY the default AWS credential chain is used
@@ -45,7 +46,10 @@ export class SesProvider implements EmailInterface {
         Content: {
           Simple: {
             Subject: { Data: subject, Charset: 'UTF-8' },
-            Body: { Html: { Data: html, Charset: 'UTF-8' } },
+            Body: {
+              Html: { Data: html, Charset: 'UTF-8' },
+              Text: { Data: emailText(html), Charset: 'UTF-8' },
+            },
             ...(headers && {
               Headers: Object.entries(headers).map(([Name, Value]) => ({
                 Name,

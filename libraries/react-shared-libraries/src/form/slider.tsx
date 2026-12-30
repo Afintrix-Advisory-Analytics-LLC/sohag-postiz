@@ -26,7 +26,7 @@ export const Slider: FC<{
         }
       }}
       className={clsx(
-        'w-[57px] h-[34px] p-[4px] border-fifth border rounded-[100px] outline-none focus-visible:ring-2 focus-visible:ring-btnPrimary',
+        'shrink-0 w-[57px] h-[34px] p-[4px] border-fifth border rounded-[100px] outline-none focus-visible:ring-2 focus-visible:ring-btnPrimary',
         value === 'on' && fill && 'bg-customColor4'
       )}
       onClick={change}

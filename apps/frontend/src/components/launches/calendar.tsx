@@ -92,7 +92,7 @@ updateDayjsLocale();
 
 const convertTimeFormatBasedOnLocality = (time: number) => {
   if (isUSCitizen()) {
-    return `${time === 12 ? 12 : time % 12}:00 ${time >= 12 ? 'PM' : 'AM'}`;
+    return `${time % 12 || 12}:00${time >= 12 ? 'pm' : 'am'}`;
   } else {
     return `${time}:00`;
   }
@@ -133,7 +133,7 @@ const WeekNowLine: FC<{ days: dayjs.Dayjs[] }> = ({ days }) => {
       >
         <div className="absolute end-0 -translate-y-1/2" style={{ top }}>
           {/* same format as the hour labels */}
-          <NowTime time={now.format(isUSCitizen() ? 'h:mm A' : 'H:mm')} />
+          <NowTime time={now.format(isUSCitizen() ? 'h:mma' : 'H:mm')} />
         </div>
       </div>
       {/* a piece per day, so nothing shows through the gaps of the sticky header */}
@@ -169,7 +169,7 @@ const DayNowLine: FC<{ now: dayjs.Dayjs; className?: string }> = ({
     )}
   >
     {/* same format as the slot labels */}
-    <NowTime time={now.format(isUSCitizen() ? 'hh:mm A' : 'LT')} />
+    <NowTime time={now.format(isUSCitizen() ? 'h:mma' : 'LT')} />
     <div className="flex-1 h-[3px] bg-newTableTextFocused" />
   </div>
 );
@@ -513,7 +513,7 @@ export const DayView = () => {
             )}
             <div className="text-center text-[14px] min-h-[21px] shrink-0">
               {slotDate(startDate, option[0].time).format(
-                isUSCitizen() ? 'hh:mm A' : 'LT'
+                isUSCitizen() ? 'h:mma' : 'LT'
               )}
             </div>
             <div
@@ -546,7 +546,7 @@ export const WeekView = () => {
       const day = weekStart.add(i, 'day');
       days.push({
         name: day.format('dddd'),
-        day: day.format('L'),
+        day: day.format('MM/DD/YY'),
         date: day,
       });
     }
@@ -569,11 +569,11 @@ export const WeekView = () => {
               <div
                 className={clsx(
                   'text-[14px] font-[600] flex items-center justify-center gap-[6px]',
-                  day.day === newDayjs().format('L') &&
+                  day.day === newDayjs().format('MM/DD/YY') &&
                     'text-newTableTextFocused'
                 )}
               >
-                {day.day === newDayjs().format('L') && (
+                {day.day === newDayjs().format('MM/DD/YY') && (
                   <div className="w-[6px] h-[6px] bg-newTableTextFocused rounded-full" />
                 )}
                 {day.day}
@@ -736,7 +736,7 @@ export const ListView = () => {
         {groupedPosts.map(([dateKey, datePosts]) => (
           <Fragment key={dateKey}>
             <div className="text-center text-[14px] min-h-[21px] text-textColor font-[500] mt-[10px]">
-              {newDayjs(dateKey).format(isUSCitizen() ? 'dddd, MMMM D, YYYY' : 'dddd, D MMMM YYYY')}
+              {newDayjs(dateKey).format(isUSCitizen() ? 'dddd, MM/DD/YY' : 'dddd, D MMMM YYYY')}
             </div>
             <div className="flex flex-col gap-[10px] mb-[20px] px-[10px]">
               {datePosts.map((post) => (
@@ -816,7 +816,7 @@ export const CalendarColumn: FC<{
         return time >= start && time < end;
       });
     }
-    const format = display === 'day' ? 'YYYY-MM-DD HH:mm' : 'DD/MM/YYYY';
+    const format = display === 'day' ? 'YYYY-MM-DD HH:mm' : 'MM/DD/YY';
     const cell = getDate.format(format);
     return posts.filter(
       (post) => postDates.get(post).format(format) === cell
@@ -870,7 +870,7 @@ export const CalendarColumn: FC<{
                       'This post was already published. Republishing will publish it again to'
                     )}{' '}
                     {post.integration?.name}{' '}
-                    {t('republish_at', 'at')} {getDate.format('DD/MM/YYYY HH:mm')}.
+                    {t('republish_at', 'at')} {getDate.format('MM/DD/YY h:mma')}.
                     {(!!item.interval || !!post.intervalInDays) && (
                       <div className="mt-[10px]">
                         {t(
@@ -1051,7 +1051,7 @@ export const CalendarColumn: FC<{
         className={clsx(
           'relative flex flex-col flex-1 text-white rounded-[8px] min-h-[70px]',
           display === 'month' && 'mobile:min-h-[44px]',
-          canDrop && 'border border-[#612BD3]'
+          canDrop && 'border border-[#1E39D6]'
         )}
       >
         <div
@@ -1503,7 +1503,7 @@ export const CalendarItem: FC<{
               isBeforeNow && brandMark && '!grayscale'
             )}
           >
-            {fromUtc(post.publishDate).format(isUSCitizen() ? 'hh:mm A' : 'HH:mm')}
+            {fromUtc(post.publishDate).format(isUSCitizen() ? 'h:mma' : 'HH:mm')}
           </div>
         )}
       </div>

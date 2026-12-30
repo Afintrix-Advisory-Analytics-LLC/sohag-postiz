@@ -88,8 +88,8 @@ const TileContext: FC<{ metric: AnalyticsMetric; value: number }> = ({
           className={clsx(
             'inline-flex items-center gap-[2px] px-[6px] rounded-[6px] font-[600] whitespace-nowrap shrink-0',
             change >= 0
-              ? 'text-[#32d583] bg-[#32d583]/10'
-              : 'text-[#f97066] bg-[#f97066]/10'
+              ? 'text-[#15803D] bg-[#15803D]/10'
+              : 'text-[#C0392B] bg-[#C0392B]/10'
           )}
         >
           {change >= 0 ? '▲' : '▼'}{' '}

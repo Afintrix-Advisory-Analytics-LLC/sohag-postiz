@@ -79,7 +79,7 @@ const SearchPostsPage: FC<{
         <div key={post.id} className="flex flex-col gap-[4px]">
           <div className="text-textColor/50 text-[12px]">
             {fromUtc(post.publishDate).format(
-              isUSCitizen() ? 'MM/DD/YYYY hh:mm A' : 'DD/MM/YYYY HH:mm'
+              isUSCitizen() ? 'MM/DD/YY h:mma' : 'MM/DD/YY h:mma'
             )}
           </div>
           <CalendarItem
@@ -191,7 +191,7 @@ const SearchPostsContent: FC = () => {
               'search_posts_placeholder',
               'Search posts by keywords'
             )}
-            className="flex-1 min-w-0 h-[44px] px-[14px] rounded-[8px] bg-newBgColorInner border border-newColColor text-[14px] outline-none focus:border-[#612BD3]"
+            className="flex-1 min-w-0 h-[44px] px-[14px] rounded-[8px] bg-newBgColorInner border border-newColColor text-[14px] outline-none focus:border-[#1E39D6]"
           />
           <div className="hidden mobile:contents">{filterButtons}</div>
         </div>

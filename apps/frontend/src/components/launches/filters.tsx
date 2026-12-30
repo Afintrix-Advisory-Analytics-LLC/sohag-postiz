@@ -62,9 +62,9 @@ export const Filters = () => {
 
     switch (calendar.display) {
       case 'day':
-        return startDate.format(short ? 'ddd (L)' : 'dddd (L)');
+        return startDate.format(short ? 'ddd (MM/DD/YY)' : 'dddd (MM/DD/YY)');
       case 'week':
-        return `${startDate.format('L')} - ${endDate.format('L')}`;
+        return `${startDate.format('MM/DD/YY')} - ${endDate.format('MM/DD/YY')}`;
       case 'month':
         return startDate.format('MMMM YYYY');
       default:
@@ -477,13 +477,13 @@ export const Filters = () => {
           className={clsx(
             'hidden mobile:flex mobile:order-2 relative w-[42px] h-[42px] rounded-[8px] border justify-center items-center cursor-pointer',
             calendar.selectedChannels
-              ? 'border-[#612BD3] text-[#612BD3]'
+              ? 'border-[#1E39D6] text-[#1E39D6]'
               : 'border-newTableBorder'
           )}
         >
           <FilterIcon />
           {calendar.selectedChannels && (
-            <div className="absolute top-[6px] end-[6px] w-[6px] h-[6px] rounded-full bg-[#612BD3]" />
+            <div className="absolute top-[6px] end-[6px] w-[6px] h-[6px] rounded-full bg-[#1E39D6]" />
           )}
         </div>
       )}

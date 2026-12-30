@@ -224,12 +224,8 @@ export class BillingController {
       try {
         await this._notificationService.sendEmail(
           user.email,
-          'Your Postiz subscription is set to cancel',
-          `Your subscription is pending cancellation and will end on ${dayjs(
-            result.cancel_at
-          ).format(
-            'D MMM, YYYY'
-          )} (UTC), the end of your current billing cycle. Until then you can keep using Postiz as usual. Changed your mind? You can reactivate at any time from the <a href="${
+          'Your Subscription Is Set to Cancel',
+          `Your subscription is pending cancellation and will end on ${new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', month: '2-digit', day: '2-digit', year: '2-digit' }).format(new Date(result.cancel_at))}, the end of your current billing cycle. Until then you can keep using Afintrix as usual. Changed your mind? You can reactivate at any time from the <a href="${
             process.env.FRONTEND_URL
           }/billing">Billing page</a>.`
         );
@@ -390,8 +386,8 @@ export class BillingController {
     if (refund.refunded) {
       await this._notificationService.sendEmail(
         process.env.EMAIL_FROM_ADDRESS,
-        'Refund issued from Chatbase',
-        `Organization ${org.name} received a refund of ${refund.amount} ${refund.currency} and their subscription was cancelled`,
+        'Refund Issued',
+        `Organization ${org.name} received a refund of ${refund.amount} ${refund.currency} and their subscription was canceled.`,
         user.email
       );
     }

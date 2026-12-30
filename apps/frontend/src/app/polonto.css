@@ -2576,7 +2576,7 @@ span.bp5-icon:empty.bp5-icon-large {
 }
 a > .bp5-code,
 a > .bp5-running-text code {
-  color: #2d72d2;
+  color: #1E39D6;
 }
 
 .bp5-code-block,
@@ -2609,22 +2609,22 @@ a > .bp5-running-text code {
 .bp5-icon.bp5-intent-primary,
 .bp5-icon-standard.bp5-intent-primary,
 .bp5-icon-large.bp5-intent-primary {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-icon.bp5-intent-success,
 .bp5-icon-standard.bp5-intent-success,
 .bp5-icon-large.bp5-intent-success {
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-icon.bp5-intent-warning,
 .bp5-icon-standard.bp5-intent-warning,
 .bp5-icon-large.bp5-intent-warning {
-  color: #935610;
+  color: #B45309;
 }
 .bp5-icon.bp5-intent-danger,
 .bp5-icon-standard.bp5-intent-danger,
 .bp5-icon-large.bp5-intent-danger {
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-heading {
   color: #1c2127;
@@ -2912,10 +2912,10 @@ h6.bp5-heading {
   border-color: rgba(255, 255, 255, 0.2);
 }
 .bp5-dark a {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark a:hover {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark a .bp5-icon,
 .bp5-dark a .bp5-icon-standard,
@@ -2957,7 +2957,7 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-dark .bp5-icon.bp5-intent-primary,
 .bp5-dark .bp5-icon-standard.bp5-intent-primary,
 .bp5-dark .bp5-icon-large.bp5-intent-primary {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-icon.bp5-intent-success,
 .bp5-dark .bp5-icon-standard.bp5-intent-success,
@@ -2967,7 +2967,7 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-dark .bp5-icon.bp5-intent-warning,
 .bp5-dark .bp5-icon-standard.bp5-intent-warning,
 .bp5-dark .bp5-icon-large.bp5-intent-warning {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-icon.bp5-intent-danger,
 .bp5-dark .bp5-icon-standard.bp5-intent-danger,
@@ -3221,7 +3221,7 @@ a > .bp5-dark .bp5-running-text code {
   }
 }
 .bp5-button.bp5-intent-primary {
-  background-color: #2d72d2;
+  background-color: #1E39D6;
   box-shadow: inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     0 1px 2px rgba(17, 20, 24, 0.1);
   color: #ffffff;
@@ -3232,13 +3232,13 @@ a > .bp5-dark .bp5-running-text code {
   color: #ffffff;
 }
 .bp5-button.bp5-intent-primary:hover {
-  background-color: #215db0;
+  background-color: #1E39D6;
   box-shadow: inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     0 1px 2px rgba(17, 20, 24, 0.2);
 }
 .bp5-button.bp5-intent-primary:active,
 .bp5-button.bp5-intent-primary.bp5-active {
-  background-color: #184a90;
+  background-color: #121CA4;
   box-shadow: inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     0 1px 2px rgba(17, 20, 24, 0.2);
 }
@@ -3263,7 +3263,7 @@ a > .bp5-dark .bp5-running-text code {
   }
 }
 .bp5-button.bp5-intent-success {
-  background-color: #238551;
+  background-color: #15803D;
   box-shadow: inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     0 1px 2px rgba(17, 20, 24, 0.1);
   color: #ffffff;
@@ -3274,7 +3274,7 @@ a > .bp5-dark .bp5-running-text code {
   color: #ffffff;
 }
 .bp5-button.bp5-intent-success:hover {
-  background-color: #1c6e42;
+  background-color: #15803D;
   box-shadow: inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     0 1px 2px rgba(17, 20, 24, 0.2);
 }
@@ -3305,7 +3305,7 @@ a > .bp5-dark .bp5-running-text code {
   }
 }
 .bp5-button.bp5-intent-warning {
-  background-color: #c87619;
+  background-color: #B45309;
   box-shadow: inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     0 1px 2px rgba(17, 20, 24, 0.1);
   color: #ffffff;
@@ -3316,7 +3316,7 @@ a > .bp5-dark .bp5-running-text code {
   color: #ffffff;
 }
 .bp5-button.bp5-intent-warning:hover {
-  background-color: #935610;
+  background-color: #B45309;
   box-shadow: inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     0 1px 2px rgba(17, 20, 24, 0.2);
 }
@@ -3347,7 +3347,7 @@ a > .bp5-dark .bp5-running-text code {
   }
 }
 .bp5-button.bp5-intent-danger {
-  background-color: #cd4246;
+  background-color: #C0392B;
   box-shadow: inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     0 1px 2px rgba(17, 20, 24, 0.1);
   color: #ffffff;
@@ -3358,7 +3358,7 @@ a > .bp5-dark .bp5-running-text code {
   color: #ffffff;
 }
 .bp5-button.bp5-intent-danger:hover {
-  background-color: #ac2f33;
+  background-color: #C0392B;
   box-shadow: inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     0 1px 2px rgba(17, 20, 24, 0.2);
 }
@@ -3611,23 +3611,23 @@ a > .bp5-dark .bp5-running-text code {
   background: rgba(143, 153, 168, 0.3);
 }
 .bp5-button.bp5-minimal.bp5-intent-primary {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-button.bp5-minimal.bp5-intent-primary:hover,
 .bp5-button.bp5-minimal.bp5-intent-primary:active,
 .bp5-button.bp5-minimal.bp5-intent-primary.bp5-active {
   background: none;
   box-shadow: none;
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-button.bp5-minimal.bp5-intent-primary:hover {
   background: rgba(45, 114, 210, 0.15);
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-button.bp5-minimal.bp5-intent-primary:active,
 .bp5-button.bp5-minimal.bp5-intent-primary.bp5-active {
   background: rgba(45, 114, 210, 0.3);
-  color: #184a90;
+  color: #121CA4;
 }
 .bp5-button.bp5-minimal.bp5-intent-primary:disabled,
 .bp5-button.bp5-minimal.bp5-intent-primary.bp5-disabled {
@@ -3641,19 +3641,19 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-button.bp5-minimal.bp5-intent-primary
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #215db0;
+  stroke: #1E39D6;
 }
 .bp5-dark .bp5-button.bp5-minimal.bp5-intent-primary {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-button.bp5-minimal.bp5-intent-primary:hover {
   background: rgba(45, 114, 210, 0.2);
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-button.bp5-minimal.bp5-intent-primary:active,
 .bp5-dark .bp5-button.bp5-minimal.bp5-intent-primary.bp5-active {
   background: rgba(45, 114, 210, 0.3);
-  color: #99c4ff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-button.bp5-minimal.bp5-intent-primary:disabled,
 .bp5-dark .bp5-button.bp5-minimal.bp5-intent-primary.bp5-disabled {
@@ -3665,18 +3665,18 @@ a > .bp5-dark .bp5-running-text code {
   background: rgba(45, 114, 210, 0.3);
 }
 .bp5-button.bp5-minimal.bp5-intent-success {
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-button.bp5-minimal.bp5-intent-success:hover,
 .bp5-button.bp5-minimal.bp5-intent-success:active,
 .bp5-button.bp5-minimal.bp5-intent-success.bp5-active {
   background: none;
   box-shadow: none;
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-button.bp5-minimal.bp5-intent-success:hover {
   background: rgba(35, 133, 81, 0.15);
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-button.bp5-minimal.bp5-intent-success:active,
 .bp5-button.bp5-minimal.bp5-intent-success.bp5-active {
@@ -3695,7 +3695,7 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-button.bp5-minimal.bp5-intent-success
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #1c6e42;
+  stroke: #15803D;
 }
 .bp5-dark .bp5-button.bp5-minimal.bp5-intent-success {
   color: #72ca9b;
@@ -3719,18 +3719,18 @@ a > .bp5-dark .bp5-running-text code {
   background: rgba(35, 133, 81, 0.3);
 }
 .bp5-button.bp5-minimal.bp5-intent-warning {
-  color: #935610;
+  color: #B45309;
 }
 .bp5-button.bp5-minimal.bp5-intent-warning:hover,
 .bp5-button.bp5-minimal.bp5-intent-warning:active,
 .bp5-button.bp5-minimal.bp5-intent-warning.bp5-active {
   background: none;
   box-shadow: none;
-  color: #935610;
+  color: #B45309;
 }
 .bp5-button.bp5-minimal.bp5-intent-warning:hover {
   background: rgba(200, 118, 25, 0.15);
-  color: #935610;
+  color: #B45309;
 }
 .bp5-button.bp5-minimal.bp5-intent-warning:active,
 .bp5-button.bp5-minimal.bp5-intent-warning.bp5-active {
@@ -3749,14 +3749,14 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-button.bp5-minimal.bp5-intent-warning
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #935610;
+  stroke: #B45309;
 }
 .bp5-dark .bp5-button.bp5-minimal.bp5-intent-warning {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-button.bp5-minimal.bp5-intent-warning:hover {
   background: rgba(200, 118, 25, 0.2);
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-button.bp5-minimal.bp5-intent-warning:active,
 .bp5-dark .bp5-button.bp5-minimal.bp5-intent-warning.bp5-active {
@@ -3773,18 +3773,18 @@ a > .bp5-dark .bp5-running-text code {
   background: rgba(200, 118, 25, 0.3);
 }
 .bp5-button.bp5-minimal.bp5-intent-danger {
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-button.bp5-minimal.bp5-intent-danger:hover,
 .bp5-button.bp5-minimal.bp5-intent-danger:active,
 .bp5-button.bp5-minimal.bp5-intent-danger.bp5-active {
   background: none;
   box-shadow: none;
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-button.bp5-minimal.bp5-intent-danger:hover {
   background: rgba(205, 66, 70, 0.15);
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-button.bp5-minimal.bp5-intent-danger:active,
 .bp5-button.bp5-minimal.bp5-intent-danger.bp5-active {
@@ -3803,7 +3803,7 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-button.bp5-minimal.bp5-intent-danger
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #ac2f33;
+  stroke: #C0392B;
 }
 .bp5-dark .bp5-button.bp5-minimal.bp5-intent-danger {
   color: #fa999c;
@@ -3892,23 +3892,23 @@ a > .bp5-dark .bp5-running-text code {
   background: rgba(143, 153, 168, 0.3);
 }
 .bp5-button.bp5-outlined.bp5-intent-primary {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-button.bp5-outlined.bp5-intent-primary:hover,
 .bp5-button.bp5-outlined.bp5-intent-primary:active,
 .bp5-button.bp5-outlined.bp5-intent-primary.bp5-active {
   background: none;
   box-shadow: none;
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-button.bp5-outlined.bp5-intent-primary:hover {
   background: rgba(45, 114, 210, 0.15);
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-button.bp5-outlined.bp5-intent-primary:active,
 .bp5-button.bp5-outlined.bp5-intent-primary.bp5-active {
   background: rgba(45, 114, 210, 0.3);
-  color: #184a90;
+  color: #121CA4;
 }
 .bp5-button.bp5-outlined.bp5-intent-primary:disabled,
 .bp5-button.bp5-outlined.bp5-intent-primary.bp5-disabled {
@@ -3922,19 +3922,19 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-button.bp5-outlined.bp5-intent-primary
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #215db0;
+  stroke: #1E39D6;
 }
 .bp5-dark .bp5-button.bp5-outlined.bp5-intent-primary {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-button.bp5-outlined.bp5-intent-primary:hover {
   background: rgba(45, 114, 210, 0.2);
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-button.bp5-outlined.bp5-intent-primary:active,
 .bp5-dark .bp5-button.bp5-outlined.bp5-intent-primary.bp5-active {
   background: rgba(45, 114, 210, 0.3);
-  color: #99c4ff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-button.bp5-outlined.bp5-intent-primary:disabled,
 .bp5-dark .bp5-button.bp5-outlined.bp5-intent-primary.bp5-disabled {
@@ -3946,18 +3946,18 @@ a > .bp5-dark .bp5-running-text code {
   background: rgba(45, 114, 210, 0.3);
 }
 .bp5-button.bp5-outlined.bp5-intent-success {
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-button.bp5-outlined.bp5-intent-success:hover,
 .bp5-button.bp5-outlined.bp5-intent-success:active,
 .bp5-button.bp5-outlined.bp5-intent-success.bp5-active {
   background: none;
   box-shadow: none;
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-button.bp5-outlined.bp5-intent-success:hover {
   background: rgba(35, 133, 81, 0.15);
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-button.bp5-outlined.bp5-intent-success:active,
 .bp5-button.bp5-outlined.bp5-intent-success.bp5-active {
@@ -3976,7 +3976,7 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-button.bp5-outlined.bp5-intent-success
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #1c6e42;
+  stroke: #15803D;
 }
 .bp5-dark .bp5-button.bp5-outlined.bp5-intent-success {
   color: #72ca9b;
@@ -4000,18 +4000,18 @@ a > .bp5-dark .bp5-running-text code {
   background: rgba(35, 133, 81, 0.3);
 }
 .bp5-button.bp5-outlined.bp5-intent-warning {
-  color: #935610;
+  color: #B45309;
 }
 .bp5-button.bp5-outlined.bp5-intent-warning:hover,
 .bp5-button.bp5-outlined.bp5-intent-warning:active,
 .bp5-button.bp5-outlined.bp5-intent-warning.bp5-active {
   background: none;
   box-shadow: none;
-  color: #935610;
+  color: #B45309;
 }
 .bp5-button.bp5-outlined.bp5-intent-warning:hover {
   background: rgba(200, 118, 25, 0.15);
-  color: #935610;
+  color: #B45309;
 }
 .bp5-button.bp5-outlined.bp5-intent-warning:active,
 .bp5-button.bp5-outlined.bp5-intent-warning.bp5-active {
@@ -4030,14 +4030,14 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-button.bp5-outlined.bp5-intent-warning
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #935610;
+  stroke: #B45309;
 }
 .bp5-dark .bp5-button.bp5-outlined.bp5-intent-warning {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-button.bp5-outlined.bp5-intent-warning:hover {
   background: rgba(200, 118, 25, 0.2);
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-button.bp5-outlined.bp5-intent-warning:active,
 .bp5-dark .bp5-button.bp5-outlined.bp5-intent-warning.bp5-active {
@@ -4054,18 +4054,18 @@ a > .bp5-dark .bp5-running-text code {
   background: rgba(200, 118, 25, 0.3);
 }
 .bp5-button.bp5-outlined.bp5-intent-danger {
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-button.bp5-outlined.bp5-intent-danger:hover,
 .bp5-button.bp5-outlined.bp5-intent-danger:active,
 .bp5-button.bp5-outlined.bp5-intent-danger.bp5-active {
   background: none;
   box-shadow: none;
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-button.bp5-outlined.bp5-intent-danger:hover {
   background: rgba(205, 66, 70, 0.15);
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-button.bp5-outlined.bp5-intent-danger:active,
 .bp5-button.bp5-outlined.bp5-intent-danger.bp5-active {
@@ -4084,7 +4084,7 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-button.bp5-outlined.bp5-intent-danger
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #ac2f33;
+  stroke: #C0392B;
 }
 .bp5-dark .bp5-button.bp5-outlined.bp5-intent-danger {
   color: #fa999c;
@@ -4179,7 +4179,7 @@ a > .bp5-dark .bp5-running-text code {
   border-color: rgba(250, 153, 156, 0.2);
 }
 .bp5-button.bp5-intent-warning {
-  background: #fbb360;
+  background: #D5AA55;
   color: #1c2127;
 }
 .bp5-button.bp5-intent-warning:not(.bp5-disabled).bp5-icon > svg {
@@ -4188,7 +4188,7 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-button.bp5-intent-warning:not(.bp5-disabled):not(.bp5-minimal):not(
     .bp5-outlined
   ):hover {
-  background: #ec9a3c;
+  background: #D5AA55;
   color: #1c2127;
 }
 .bp5-button.bp5-intent-warning:not(.bp5-disabled):not(.bp5-minimal):not(
@@ -4197,7 +4197,7 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-button.bp5-intent-warning:not(.bp5-disabled):not(.bp5-minimal):not(
     .bp5-outlined
   ).bp5-active {
-  background: #c87619;
+  background: #B45309;
   color: #1c2127;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
@@ -4229,7 +4229,7 @@ a > .bp5-dark .bp5-running-text code {
 .bp5-dark
   .bp5-button.bp5-intent-warning.bp5-outlined:not(.bp5-disabled).bp5-icon
   > svg {
-  fill: #fbb360;
+  fill: #D5AA55;
 }
 
 a.bp5-button {
@@ -4376,23 +4376,23 @@ a.bp5-button.bp5-disabled {
   background: rgba(143, 153, 168, 0.3);
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary:hover,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary:active,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary.bp5-active {
   background: none;
   box-shadow: none;
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary:hover {
   background: rgba(45, 114, 210, 0.15);
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary:active,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary.bp5-active {
   background: rgba(45, 114, 210, 0.3);
-  color: #184a90;
+  color: #121CA4;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary:disabled,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary.bp5-disabled {
@@ -4409,21 +4409,21 @@ a.bp5-button.bp5-disabled {
   .bp5-button.bp5-intent-primary
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #215db0;
+  stroke: #1E39D6;
 }
 .bp5-dark .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary:hover {
   background: rgba(45, 114, 210, 0.2);
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary:active,
 .bp5-dark
   .bp5-button-group.bp5-minimal
   .bp5-button.bp5-intent-primary.bp5-active {
   background: rgba(45, 114, 210, 0.3);
-  color: #99c4ff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-primary:disabled,
 .bp5-dark
@@ -4441,18 +4441,18 @@ a.bp5-button.bp5-disabled {
   background: rgba(45, 114, 210, 0.3);
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-success {
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-success:hover,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-success:active,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-success.bp5-active {
   background: none;
   box-shadow: none;
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-success:hover {
   background: rgba(35, 133, 81, 0.15);
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-success:active,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-success.bp5-active {
@@ -4474,7 +4474,7 @@ a.bp5-button.bp5-disabled {
   .bp5-button.bp5-intent-success
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #1c6e42;
+  stroke: #15803D;
 }
 .bp5-dark .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-success {
   color: #72ca9b;
@@ -4506,18 +4506,18 @@ a.bp5-button.bp5-disabled {
   background: rgba(35, 133, 81, 0.3);
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-warning {
-  color: #935610;
+  color: #B45309;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-warning:hover,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-warning:active,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-warning.bp5-active {
   background: none;
   box-shadow: none;
-  color: #935610;
+  color: #B45309;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-warning:hover {
   background: rgba(200, 118, 25, 0.15);
-  color: #935610;
+  color: #B45309;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-warning:active,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-warning.bp5-active {
@@ -4539,14 +4539,14 @@ a.bp5-button.bp5-disabled {
   .bp5-button.bp5-intent-warning
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #935610;
+  stroke: #B45309;
 }
 .bp5-dark .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-warning {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-warning:hover {
   background: rgba(200, 118, 25, 0.2);
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-warning:active,
 .bp5-dark
@@ -4571,18 +4571,18 @@ a.bp5-button.bp5-disabled {
   background: rgba(200, 118, 25, 0.3);
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-danger {
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-danger:hover,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-danger:active,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-danger.bp5-active {
   background: none;
   box-shadow: none;
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-danger:hover {
   background: rgba(205, 66, 70, 0.15);
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-danger:active,
 .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-danger.bp5-active {
@@ -4603,7 +4603,7 @@ a.bp5-button.bp5-disabled {
   .bp5-button.bp5-intent-danger
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #ac2f33;
+  stroke: #C0392B;
 }
 .bp5-dark .bp5-button-group.bp5-minimal .bp5-button.bp5-intent-danger {
   color: #fa999c;
@@ -4763,7 +4763,7 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-callout.bp5-intent-primary {
   background-color: rgba(45, 114, 210, 0.1);
-  color: #215db0;
+  color: #1E39D6;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-callout.bp5-intent-primary {
@@ -4773,20 +4773,20 @@ a.bp5-button.bp5-disabled {
 .bp5-callout.bp5-intent-primary[class*='bp5-icon-']::before,
 .bp5-callout.bp5-intent-primary > .bp5-icon:first-child,
 .bp5-callout.bp5-intent-primary .bp5-heading {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-dark .bp5-callout.bp5-intent-primary {
   background-color: rgba(45, 114, 210, 0.2);
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-callout.bp5-intent-primary[class*='bp5-icon-']::before,
 .bp5-dark .bp5-callout.bp5-intent-primary > .bp5-icon:first-child,
 .bp5-dark .bp5-callout.bp5-intent-primary .bp5-heading {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-callout.bp5-intent-success {
   background-color: rgba(35, 133, 81, 0.1);
-  color: #1c6e42;
+  color: #15803D;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-callout.bp5-intent-success {
@@ -4796,7 +4796,7 @@ a.bp5-button.bp5-disabled {
 .bp5-callout.bp5-intent-success[class*='bp5-icon-']::before,
 .bp5-callout.bp5-intent-success > .bp5-icon:first-child,
 .bp5-callout.bp5-intent-success .bp5-heading {
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-dark .bp5-callout.bp5-intent-success {
   background-color: rgba(35, 133, 81, 0.2);
@@ -4809,7 +4809,7 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-callout.bp5-intent-warning {
   background-color: rgba(200, 118, 25, 0.1);
-  color: #935610;
+  color: #B45309;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-callout.bp5-intent-warning {
@@ -4819,20 +4819,20 @@ a.bp5-button.bp5-disabled {
 .bp5-callout.bp5-intent-warning[class*='bp5-icon-']::before,
 .bp5-callout.bp5-intent-warning > .bp5-icon:first-child,
 .bp5-callout.bp5-intent-warning .bp5-heading {
-  color: #935610;
+  color: #B45309;
 }
 .bp5-dark .bp5-callout.bp5-intent-warning {
   background-color: rgba(200, 118, 25, 0.2);
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-callout.bp5-intent-warning[class*='bp5-icon-']::before,
 .bp5-dark .bp5-callout.bp5-intent-warning > .bp5-icon:first-child,
 .bp5-dark .bp5-callout.bp5-intent-warning .bp5-heading {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-callout.bp5-intent-danger {
   background-color: rgba(205, 66, 70, 0.1);
-  color: #ac2f33;
+  color: #C0392B;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-callout.bp5-intent-danger {
@@ -4842,7 +4842,7 @@ a.bp5-button.bp5-disabled {
 .bp5-callout.bp5-intent-danger[class*='bp5-icon-']::before,
 .bp5-callout.bp5-intent-danger > .bp5-icon:first-child,
 .bp5-callout.bp5-intent-danger .bp5-heading {
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-dark .bp5-callout.bp5-intent-danger {
   background-color: rgba(205, 66, 70, 0.2);
@@ -4857,10 +4857,10 @@ a.bp5-button.bp5-disabled {
   text-decoration: underline;
 }
 .bp5-callout.bp5-intent-primary a:hover {
-  color: #184a90;
+  color: #121CA4;
 }
 .bp5-dark .bp5-callout.bp5-intent-primary a:hover {
-  color: #99c4ff;
+  color: #8FA0EC;
 }
 .bp5-running-text .bp5-callout {
   margin: 20px 0;
@@ -4972,11 +4972,11 @@ a.bp5-button.bp5-disabled {
     0 2px 4px rgba(17, 20, 24, 0.4), 0 8px 24px rgba(17, 20, 24, 0.4);
 }
 .bp5-card.bp5-interactive.bp5-selected {
-  box-shadow: 0 0 0 3px rgba(76, 144, 240, 0.2), 0 0 0 1px #4c90f0;
+  box-shadow: 0 0 0 3px rgba(76, 144, 240, 0.2), 0 0 0 1px #1E39D6;
 }
 .bp5-card.bp5-interactive.bp5-selected.bp5-dark,
 .bp5-dark .bp5-card.bp5-interactive.bp5-selected {
-  box-shadow: 0 0 0 3px rgba(138, 187, 255, 0.4), 0 0 0 1px #8abbff;
+  box-shadow: 0 0 0 3px rgba(138, 187, 255, 0.4), 0 0 0 1px #8FA0EC;
 }
 .bp5-card.bp5-interactive:active {
   box-shadow: 0 0 0 1px rgba(17, 20, 24, 0.1), 0 1px 1px rgba(17, 20, 24, 0.2);
@@ -5435,7 +5435,7 @@ a.bp5-button.bp5-disabled {
   background-color: rgba(171, 179, 191, 0.6);
 }
 .bp5-active.bp5-dialog-step-viewed .bp5-dialog-step-icon {
-  background-color: #4c90f0;
+  background-color: #1E39D6;
 }
 .bp5-dialog-step-viewed .bp5-dialog-step-icon {
   background-color: #8f99a8;
@@ -5450,7 +5450,7 @@ a.bp5-button.bp5-disabled {
   color: rgba(171, 179, 191, 0.6);
 }
 .bp5-active.bp5-dialog-step-viewed .bp5-dialog-step-title {
-  color: #4c90f0;
+  color: #1E39D6;
 }
 .bp5-dialog-step-viewed:not(.bp5-active) .bp5-dialog-step-title {
   color: #1c2127;
@@ -5692,7 +5692,7 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-editable-text.bp5-editable-text-editing::before {
   background-color: #ffffff;
-  box-shadow: inset 0 0 0 1px #2d72d2, 0 0 0 2px rgba(45, 114, 210, 0.3),
+  box-shadow: inset 0 0 0 1px #1E39D6, 0 0 0 2px rgba(45, 114, 210, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
@@ -5702,86 +5702,86 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-editable-text.bp5-intent-primary
   .bp5-editable-text-input::-moz-placeholder {
-  color: #2d72d2;
+  color: #1E39D6;
 }
 .bp5-editable-text.bp5-intent-primary
   .bp5-editable-text-input:-ms-input-placeholder {
-  color: #2d72d2;
+  color: #1E39D6;
 }
 .bp5-editable-text.bp5-intent-primary .bp5-editable-text-content,
 .bp5-editable-text.bp5-intent-primary .bp5-editable-text-input,
 .bp5-editable-text.bp5-intent-primary .bp5-editable-text-input::placeholder {
-  color: #2d72d2;
+  color: #1E39D6;
 }
 .bp5-editable-text.bp5-intent-primary:hover::before {
   box-shadow: 0 0 0 0 rgba(45, 114, 210, 0), 0 0 0 0 rgba(45, 114, 210, 0),
     inset 0 0 0 1px rgba(45, 114, 210, 0.4);
 }
 .bp5-editable-text.bp5-intent-primary.bp5-editable-text-editing::before {
-  box-shadow: inset 0 0 0 1px #2d72d2, 0 0 0 2px rgba(45, 114, 210, 0.3),
+  box-shadow: inset 0 0 0 1px #1E39D6, 0 0 0 2px rgba(45, 114, 210, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-editable-text.bp5-intent-success
   .bp5-editable-text-input::-moz-placeholder {
-  color: #238551;
+  color: #15803D;
 }
 .bp5-editable-text.bp5-intent-success
   .bp5-editable-text-input:-ms-input-placeholder {
-  color: #238551;
+  color: #15803D;
 }
 .bp5-editable-text.bp5-intent-success .bp5-editable-text-content,
 .bp5-editable-text.bp5-intent-success .bp5-editable-text-input,
 .bp5-editable-text.bp5-intent-success .bp5-editable-text-input::placeholder {
-  color: #238551;
+  color: #15803D;
 }
 .bp5-editable-text.bp5-intent-success:hover::before {
   box-shadow: 0 0 0 0 rgba(35, 133, 81, 0), 0 0 0 0 rgba(35, 133, 81, 0),
     inset 0 0 0 1px rgba(35, 133, 81, 0.4);
 }
 .bp5-editable-text.bp5-intent-success.bp5-editable-text-editing::before {
-  box-shadow: inset 0 0 0 1px #238551, 0 0 0 2px rgba(35, 133, 81, 0.3),
+  box-shadow: inset 0 0 0 1px #15803D, 0 0 0 2px rgba(35, 133, 81, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-editable-text.bp5-intent-warning
   .bp5-editable-text-input::-moz-placeholder {
-  color: #c87619;
+  color: #B45309;
 }
 .bp5-editable-text.bp5-intent-warning
   .bp5-editable-text-input:-ms-input-placeholder {
-  color: #c87619;
+  color: #B45309;
 }
 .bp5-editable-text.bp5-intent-warning .bp5-editable-text-content,
 .bp5-editable-text.bp5-intent-warning .bp5-editable-text-input,
 .bp5-editable-text.bp5-intent-warning .bp5-editable-text-input::placeholder {
-  color: #c87619;
+  color: #B45309;
 }
 .bp5-editable-text.bp5-intent-warning:hover::before {
   box-shadow: 0 0 0 0 rgba(200, 118, 25, 0), 0 0 0 0 rgba(200, 118, 25, 0),
     inset 0 0 0 1px rgba(200, 118, 25, 0.4);
 }
 .bp5-editable-text.bp5-intent-warning.bp5-editable-text-editing::before {
-  box-shadow: inset 0 0 0 1px #c87619, 0 0 0 2px rgba(200, 118, 25, 0.3),
+  box-shadow: inset 0 0 0 1px #B45309, 0 0 0 2px rgba(200, 118, 25, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-editable-text.bp5-intent-danger
   .bp5-editable-text-input::-moz-placeholder {
-  color: #cd4246;
+  color: #C0392B;
 }
 .bp5-editable-text.bp5-intent-danger
   .bp5-editable-text-input:-ms-input-placeholder {
-  color: #cd4246;
+  color: #C0392B;
 }
 .bp5-editable-text.bp5-intent-danger .bp5-editable-text-content,
 .bp5-editable-text.bp5-intent-danger .bp5-editable-text-input,
 .bp5-editable-text.bp5-intent-danger .bp5-editable-text-input::placeholder {
-  color: #cd4246;
+  color: #C0392B;
 }
 .bp5-editable-text.bp5-intent-danger:hover::before {
   box-shadow: 0 0 0 0 rgba(205, 66, 70, 0), 0 0 0 0 rgba(205, 66, 70, 0),
     inset 0 0 0 1px rgba(205, 66, 70, 0.4);
 }
 .bp5-editable-text.bp5-intent-danger.bp5-editable-text-editing::before {
-  box-shadow: inset 0 0 0 1px #cd4246, 0 0 0 2px rgba(205, 66, 70, 0.3),
+  box-shadow: inset 0 0 0 1px #C0392B, 0 0 0 2px rgba(205, 66, 70, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-dark .bp5-editable-text:hover::before {
@@ -5790,7 +5790,7 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-dark .bp5-editable-text.bp5-editable-text-editing::before {
   background-color: rgba(17, 20, 24, 0.3);
-  box-shadow: inset 0 0 0 1px #4c90f0, 0 0 0 2px rgba(76, 144, 240, 0.3),
+  box-shadow: inset 0 0 0 1px #1E39D6, 0 0 0 2px rgba(76, 144, 240, 0.3),
     inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
@@ -5800,19 +5800,19 @@ a.bp5-button.bp5-disabled {
 .bp5-dark
   .bp5-editable-text.bp5-intent-primary
   .bp5-editable-text-input::-moz-placeholder {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark
   .bp5-editable-text.bp5-intent-primary
   .bp5-editable-text-input:-ms-input-placeholder {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-editable-text.bp5-intent-primary .bp5-editable-text-content,
 .bp5-dark .bp5-editable-text.bp5-intent-primary .bp5-editable-text-input,
 .bp5-dark
   .bp5-editable-text.bp5-intent-primary
   .bp5-editable-text-input::placeholder {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-editable-text.bp5-intent-primary:hover::before {
   box-shadow: 0 0 0 0 rgba(138, 187, 255, 0), 0 0 0 0 rgba(138, 187, 255, 0),
@@ -5820,7 +5820,7 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-dark
   .bp5-editable-text.bp5-intent-primary.bp5-editable-text-editing::before {
-  box-shadow: inset 0 0 0 1px #8abbff, 0 0 0 2px rgba(138, 187, 255, 0.3),
+  box-shadow: inset 0 0 0 1px #8FA0EC, 0 0 0 2px rgba(138, 187, 255, 0.3),
     inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
@@ -5854,19 +5854,19 @@ a.bp5-button.bp5-disabled {
 .bp5-dark
   .bp5-editable-text.bp5-intent-warning
   .bp5-editable-text-input::-moz-placeholder {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark
   .bp5-editable-text.bp5-intent-warning
   .bp5-editable-text-input:-ms-input-placeholder {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-editable-text.bp5-intent-warning .bp5-editable-text-content,
 .bp5-dark .bp5-editable-text.bp5-intent-warning .bp5-editable-text-input,
 .bp5-dark
   .bp5-editable-text.bp5-intent-warning
   .bp5-editable-text-input::placeholder {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-editable-text.bp5-intent-warning:hover::before {
   box-shadow: 0 0 0 0 rgba(251, 179, 96, 0), 0 0 0 0 rgba(251, 179, 96, 0),
@@ -5874,7 +5874,7 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-dark
   .bp5-editable-text.bp5-intent-warning.bp5-editable-text-editing::before {
-  box-shadow: inset 0 0 0 1px #fbb360, 0 0 0 2px rgba(251, 179, 96, 0.3),
+  box-shadow: inset 0 0 0 1px #D5AA55, 0 0 0 2px rgba(251, 179, 96, 0.3),
     inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
@@ -6232,7 +6232,7 @@ a.bp5-button.bp5-disabled {
   text-transform: none;
 }
 .bp5-control input:checked ~ .bp5-control-indicator {
-  background-color: #2d72d2;
+  background-color: #1E39D6;
   box-shadow: inset 0 0 0 1px rgba(17, 20, 24, 0.2);
   color: #ffffff;
 }
@@ -6243,7 +6243,7 @@ a.bp5-button.bp5-disabled {
   }
 }
 .bp5-control:hover input:checked ~ .bp5-control-indicator {
-  background-color: #215db0;
+  background-color: #1E39D6;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-control:hover input:checked ~ .bp5-control-indicator {
@@ -6251,7 +6251,7 @@ a.bp5-button.bp5-disabled {
   }
 }
 .bp5-control input:not(:disabled):active:checked ~ .bp5-control-indicator {
-  background: #184a90;
+  background: #121CA4;
 }
 .bp5-control input:disabled:checked ~ .bp5-control-indicator {
   background: rgba(45, 114, 210, 0.5);
@@ -6273,14 +6273,14 @@ a.bp5-button.bp5-disabled {
   }
 }
 .bp5-dark .bp5-control:hover input:checked ~ .bp5-control-indicator {
-  background-color: #215db0;
+  background-color: #1E39D6;
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
 }
 .bp5-dark
   .bp5-control
   input:not(:disabled):active:checked
   ~ .bp5-control-indicator {
-  background-color: #184a90;
+  background-color: #121CA4;
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
 }
 .bp5-dark .bp5-control input:disabled:checked ~ .bp5-control-indicator {
@@ -6365,7 +6365,7 @@ a.bp5-button.bp5-disabled {
   outline: rgba(45, 114, 210, 0.6) solid 2px;
   outline-offset: 2px;
   -moz-outline-radius: 6px;
-  outline: #2d72d2 solid 2px;
+  outline: #1E39D6 solid 2px;
 }
 .bp5-control.bp5-align-right .bp5-control-indicator {
   float: right;
@@ -6394,7 +6394,7 @@ a.bp5-button.bp5-disabled {
   margin-top: 0;
 }
 .bp5-control.bp5-checkbox input:indeterminate ~ .bp5-control-indicator {
-  background-color: #2d72d2;
+  background-color: #1E39D6;
   box-shadow: inset 0 0 0 1px rgba(17, 20, 24, 0.2);
   color: #ffffff;
 }
@@ -6405,7 +6405,7 @@ a.bp5-button.bp5-disabled {
   }
 }
 .bp5-control.bp5-checkbox:hover input:indeterminate ~ .bp5-control-indicator {
-  background-color: #215db0;
+  background-color: #1E39D6;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-control.bp5-checkbox:hover input:indeterminate ~ .bp5-control-indicator {
@@ -6415,7 +6415,7 @@ a.bp5-button.bp5-disabled {
 .bp5-control.bp5-checkbox
   input:not(:disabled):active:indeterminate
   ~ .bp5-control-indicator {
-  background: #184a90;
+  background: #121CA4;
 }
 .bp5-control.bp5-checkbox
   input:disabled:indeterminate
@@ -6450,14 +6450,14 @@ a.bp5-button.bp5-disabled {
   .bp5-control.bp5-checkbox:hover
   input:indeterminate
   ~ .bp5-control-indicator {
-  background-color: #215db0;
+  background-color: #1E39D6;
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
 }
 .bp5-dark
   .bp5-control.bp5-checkbox
   input:not(:disabled):active:indeterminate
   ~ .bp5-control-indicator {
-  background-color: #184a90;
+  background-color: #121CA4;
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
 }
 .bp5-dark
@@ -6544,16 +6544,16 @@ a.bp5-button.bp5-disabled {
   box-shadow: none;
 }
 .bp5-control.bp5-switch input:checked ~ .bp5-control-indicator {
-  background: #2d72d2;
+  background: #1E39D6;
   color: #ffffff;
 }
 .bp5-control.bp5-switch:hover input:checked ~ .bp5-control-indicator {
-  background: #215db0;
+  background: #1E39D6;
 }
 .bp5-control.bp5-switch
   input:checked:not(:disabled):active
   ~ .bp5-control-indicator {
-  background: #184a90;
+  background: #121CA4;
 }
 .bp5-control.bp5-switch input:checked:disabled ~ .bp5-control-indicator {
   background: rgba(45, 114, 210, 0.5);
@@ -6669,17 +6669,17 @@ a.bp5-button.bp5-disabled {
   box-shadow: none;
 }
 .bp5-dark .bp5-control.bp5-switch input:checked ~ .bp5-control-indicator {
-  background: #2d72d2;
+  background: #1E39D6;
   color: #ffffff;
 }
 .bp5-dark .bp5-control.bp5-switch:hover input:checked ~ .bp5-control-indicator {
-  background: #215db0;
+  background: #1E39D6;
 }
 .bp5-dark
   .bp5-control.bp5-switch
   input:checked:not(:disabled):active
   ~ .bp5-control-indicator {
-  background: #184a90;
+  background: #121CA4;
 }
 .bp5-dark
   .bp5-control.bp5-switch
@@ -6778,7 +6778,7 @@ a.bp5-button.bp5-disabled {
   background-color: rgba(143, 153, 168, 0.15);
 }
 .bp5-dark .bp5-control input:focus ~ .bp5-control-indicator {
-  outline: #8abbff solid 2px;
+  outline: #8FA0EC solid 2px;
 }
 .bp5-dark .bp5-control input:not(:disabled):active ~ .bp5-control-indicator {
   background: rgba(143, 153, 168, 0.3);
@@ -6920,7 +6920,7 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-file-upload-input:focus,
 .bp5-file-upload-input.bp5-active {
-  box-shadow: inset 0 0 0 1px #2d72d2, 0 0 0 2px rgba(45, 114, 210, 0.3),
+  box-shadow: inset 0 0 0 1px #1E39D6, 0 0 0 2px rgba(45, 114, 210, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-file-upload-input[type='search'],
@@ -7048,7 +7048,7 @@ a.bp5-button.bp5-disabled {
   color: #abb3bf;
 }
 .bp5-dark .bp5-file-upload-input:focus {
-  box-shadow: inset 0 0 0 1px #4c90f0, inset 0 0 0 1px #4c90f0,
+  box-shadow: inset 0 0 0 1px #1E39D6, inset 0 0 0 1px #1E39D6,
     0 0 0 2px rgba(76, 144, 240, 0.3);
 }
 .bp5-dark .bp5-file-upload-input[readonly] {
@@ -7103,16 +7103,16 @@ a.bp5-button.bp5-disabled {
   margin-top: 5px;
 }
 .bp5-form-group.bp5-intent-primary .bp5-form-helper-text {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-form-group.bp5-intent-success .bp5-form-helper-text {
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-form-group.bp5-intent-warning .bp5-form-helper-text {
-  color: #935610;
+  color: #B45309;
 }
 .bp5-form-group.bp5-intent-danger .bp5-form-helper-text {
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-form-group.bp5-fill {
   width: 100%;
@@ -7136,13 +7136,13 @@ a.bp5-button.bp5-disabled {
   color: rgba(95, 107, 124, 0.6) !important;
 }
 .bp5-dark .bp5-form-group.bp5-intent-primary .bp5-form-helper-text {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-form-group.bp5-intent-success .bp5-form-helper-text {
   color: #72ca9b;
 }
 .bp5-dark .bp5-form-group.bp5-intent-warning .bp5-form-helper-text {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-form-group.bp5-intent-danger .bp5-form-helper-text {
   color: #fa999c;
@@ -7393,15 +7393,15 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-input-group.bp5-intent-primary .bp5-input {
   box-shadow: 0 0 0 0 rgba(45, 114, 210, 0), 0 0 0 0 rgba(45, 114, 210, 0),
-    inset 0 0 0 1px #2d72d2, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
+    inset 0 0 0 1px #1E39D6, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     inset 0 1px 1px rgba(17, 20, 24, 0.3);
 }
 .bp5-input-group.bp5-intent-primary .bp5-input:focus {
-  box-shadow: inset 0 0 0 1px #2d72d2, 0 0 0 2px rgba(45, 114, 210, 0.3),
+  box-shadow: inset 0 0 0 1px #1E39D6, 0 0 0 2px rgba(45, 114, 210, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-input-group.bp5-intent-primary .bp5-input[readonly] {
-  box-shadow: inset 0 0 0 1px #2d72d2;
+  box-shadow: inset 0 0 0 1px #1E39D6;
 }
 .bp5-input-group.bp5-intent-primary .bp5-input:disabled,
 .bp5-input-group.bp5-intent-primary .bp5-input.bp5-disabled {
@@ -7409,39 +7409,39 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-dark .bp5-input-group.bp5-intent-primary .bp5-input {
   box-shadow: 0 0 0 0 rgba(76, 144, 240, 0), 0 0 0 0 rgba(76, 144, 240, 0),
-    0 0 0 0 rgba(76, 144, 240, 0), inset 0 0 0 1px #4c90f0,
+    0 0 0 0 rgba(76, 144, 240, 0), inset 0 0 0 1px #1E39D6,
     inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-input-group.bp5-intent-primary .bp5-input:focus {
-  box-shadow: inset 0 0 0 1px #4c90f0, inset 0 0 0 1px #4c90f0,
+  box-shadow: inset 0 0 0 1px #1E39D6, inset 0 0 0 1px #1E39D6,
     0 0 0 2px rgba(76, 144, 240, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-input-group.bp5-intent-primary .bp5-input[readonly] {
-  box-shadow: inset 0 0 0 1px #4c90f0;
+  box-shadow: inset 0 0 0 1px #1E39D6;
 }
 .bp5-dark .bp5-input-group.bp5-intent-primary .bp5-input:disabled,
 .bp5-dark .bp5-input-group.bp5-intent-primary .bp5-input.bp5-disabled {
   box-shadow: none;
 }
 .bp5-input-group.bp5-intent-primary > .bp5-icon {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-dark .bp5-input-group.bp5-intent-primary > .bp5-icon {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-input-group.bp5-intent-success .bp5-input {
   box-shadow: 0 0 0 0 rgba(35, 133, 81, 0), 0 0 0 0 rgba(35, 133, 81, 0),
-    inset 0 0 0 1px #238551, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
+    inset 0 0 0 1px #15803D, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     inset 0 1px 1px rgba(17, 20, 24, 0.3);
 }
 .bp5-input-group.bp5-intent-success .bp5-input:focus {
-  box-shadow: inset 0 0 0 1px #238551, 0 0 0 2px rgba(35, 133, 81, 0.3),
+  box-shadow: inset 0 0 0 1px #15803D, 0 0 0 2px rgba(35, 133, 81, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-input-group.bp5-intent-success .bp5-input[readonly] {
-  box-shadow: inset 0 0 0 1px #238551;
+  box-shadow: inset 0 0 0 1px #15803D;
 }
 .bp5-input-group.bp5-intent-success .bp5-input:disabled,
 .bp5-input-group.bp5-intent-success .bp5-input.bp5-disabled {
@@ -7449,39 +7449,39 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-dark .bp5-input-group.bp5-intent-success .bp5-input {
   box-shadow: 0 0 0 0 rgba(50, 164, 103, 0), 0 0 0 0 rgba(50, 164, 103, 0),
-    0 0 0 0 rgba(50, 164, 103, 0), inset 0 0 0 1px #32a467,
+    0 0 0 0 rgba(50, 164, 103, 0), inset 0 0 0 1px #15803D,
     inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-input-group.bp5-intent-success .bp5-input:focus {
-  box-shadow: inset 0 0 0 1px #32a467, inset 0 0 0 1px #32a467,
+  box-shadow: inset 0 0 0 1px #15803D, inset 0 0 0 1px #15803D,
     0 0 0 2px rgba(50, 164, 103, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-input-group.bp5-intent-success .bp5-input[readonly] {
-  box-shadow: inset 0 0 0 1px #32a467;
+  box-shadow: inset 0 0 0 1px #15803D;
 }
 .bp5-dark .bp5-input-group.bp5-intent-success .bp5-input:disabled,
 .bp5-dark .bp5-input-group.bp5-intent-success .bp5-input.bp5-disabled {
   box-shadow: none;
 }
 .bp5-input-group.bp5-intent-success > .bp5-icon {
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-dark .bp5-input-group.bp5-intent-success > .bp5-icon {
   color: #72ca9b;
 }
 .bp5-input-group.bp5-intent-warning .bp5-input {
   box-shadow: 0 0 0 0 rgba(200, 118, 25, 0), 0 0 0 0 rgba(200, 118, 25, 0),
-    inset 0 0 0 1px #c87619, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
+    inset 0 0 0 1px #B45309, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     inset 0 1px 1px rgba(17, 20, 24, 0.3);
 }
 .bp5-input-group.bp5-intent-warning .bp5-input:focus {
-  box-shadow: inset 0 0 0 1px #c87619, 0 0 0 2px rgba(200, 118, 25, 0.3),
+  box-shadow: inset 0 0 0 1px #B45309, 0 0 0 2px rgba(200, 118, 25, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-input-group.bp5-intent-warning .bp5-input[readonly] {
-  box-shadow: inset 0 0 0 1px #c87619;
+  box-shadow: inset 0 0 0 1px #B45309;
 }
 .bp5-input-group.bp5-intent-warning .bp5-input:disabled,
 .bp5-input-group.bp5-intent-warning .bp5-input.bp5-disabled {
@@ -7489,39 +7489,39 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-dark .bp5-input-group.bp5-intent-warning .bp5-input {
   box-shadow: 0 0 0 0 rgba(236, 154, 60, 0), 0 0 0 0 rgba(236, 154, 60, 0),
-    0 0 0 0 rgba(236, 154, 60, 0), inset 0 0 0 1px #ec9a3c,
+    0 0 0 0 rgba(236, 154, 60, 0), inset 0 0 0 1px #D5AA55,
     inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-input-group.bp5-intent-warning .bp5-input:focus {
-  box-shadow: inset 0 0 0 1px #ec9a3c, inset 0 0 0 1px #ec9a3c,
+  box-shadow: inset 0 0 0 1px #D5AA55, inset 0 0 0 1px #D5AA55,
     0 0 0 2px rgba(236, 154, 60, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-input-group.bp5-intent-warning .bp5-input[readonly] {
-  box-shadow: inset 0 0 0 1px #ec9a3c;
+  box-shadow: inset 0 0 0 1px #D5AA55;
 }
 .bp5-dark .bp5-input-group.bp5-intent-warning .bp5-input:disabled,
 .bp5-dark .bp5-input-group.bp5-intent-warning .bp5-input.bp5-disabled {
   box-shadow: none;
 }
 .bp5-input-group.bp5-intent-warning > .bp5-icon {
-  color: #935610;
+  color: #B45309;
 }
 .bp5-dark .bp5-input-group.bp5-intent-warning > .bp5-icon {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-input-group.bp5-intent-danger .bp5-input {
   box-shadow: 0 0 0 0 rgba(205, 66, 70, 0), 0 0 0 0 rgba(205, 66, 70, 0),
-    inset 0 0 0 1px #cd4246, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
+    inset 0 0 0 1px #C0392B, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     inset 0 1px 1px rgba(17, 20, 24, 0.3);
 }
 .bp5-input-group.bp5-intent-danger .bp5-input:focus {
-  box-shadow: inset 0 0 0 1px #cd4246, 0 0 0 2px rgba(205, 66, 70, 0.3),
+  box-shadow: inset 0 0 0 1px #C0392B, 0 0 0 2px rgba(205, 66, 70, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-input-group.bp5-intent-danger .bp5-input[readonly] {
-  box-shadow: inset 0 0 0 1px #cd4246;
+  box-shadow: inset 0 0 0 1px #C0392B;
 }
 .bp5-input-group.bp5-intent-danger .bp5-input:disabled,
 .bp5-input-group.bp5-intent-danger .bp5-input.bp5-disabled {
@@ -7546,7 +7546,7 @@ a.bp5-button.bp5-disabled {
   box-shadow: none;
 }
 .bp5-input-group.bp5-intent-danger > .bp5-icon {
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-dark .bp5-input-group.bp5-intent-danger > .bp5-icon {
   color: #fa999c;
@@ -7584,7 +7584,7 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-input:focus,
 .bp5-input.bp5-active {
-  box-shadow: inset 0 0 0 1px #2d72d2, 0 0 0 2px rgba(45, 114, 210, 0.3),
+  box-shadow: inset 0 0 0 1px #1E39D6, 0 0 0 2px rgba(45, 114, 210, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-input[type='search'],
@@ -7662,7 +7662,7 @@ a.bp5-button.bp5-disabled {
   color: #abb3bf;
 }
 .bp5-dark .bp5-input:focus {
-  box-shadow: inset 0 0 0 1px #4c90f0, inset 0 0 0 1px #4c90f0,
+  box-shadow: inset 0 0 0 1px #1E39D6, inset 0 0 0 1px #1E39D6,
     0 0 0 2px rgba(76, 144, 240, 0.3);
 }
 .bp5-dark .bp5-input[readonly] {
@@ -7676,15 +7676,15 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-input.bp5-intent-primary {
   box-shadow: 0 0 0 0 rgba(45, 114, 210, 0), 0 0 0 0 rgba(45, 114, 210, 0),
-    inset 0 0 0 1px #2d72d2, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
+    inset 0 0 0 1px #1E39D6, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     inset 0 1px 1px rgba(17, 20, 24, 0.3);
 }
 .bp5-input.bp5-intent-primary:focus {
-  box-shadow: inset 0 0 0 1px #2d72d2, 0 0 0 2px rgba(45, 114, 210, 0.3),
+  box-shadow: inset 0 0 0 1px #1E39D6, 0 0 0 2px rgba(45, 114, 210, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-input.bp5-intent-primary[readonly] {
-  box-shadow: inset 0 0 0 1px #2d72d2;
+  box-shadow: inset 0 0 0 1px #1E39D6;
 }
 .bp5-input.bp5-intent-primary:disabled,
 .bp5-input.bp5-intent-primary.bp5-disabled {
@@ -7692,17 +7692,17 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-dark .bp5-input.bp5-intent-primary {
   box-shadow: 0 0 0 0 rgba(76, 144, 240, 0), 0 0 0 0 rgba(76, 144, 240, 0),
-    0 0 0 0 rgba(76, 144, 240, 0), inset 0 0 0 1px #4c90f0,
+    0 0 0 0 rgba(76, 144, 240, 0), inset 0 0 0 1px #1E39D6,
     inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-input.bp5-intent-primary:focus {
-  box-shadow: inset 0 0 0 1px #4c90f0, inset 0 0 0 1px #4c90f0,
+  box-shadow: inset 0 0 0 1px #1E39D6, inset 0 0 0 1px #1E39D6,
     0 0 0 2px rgba(76, 144, 240, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-input.bp5-intent-primary[readonly] {
-  box-shadow: inset 0 0 0 1px #4c90f0;
+  box-shadow: inset 0 0 0 1px #1E39D6;
 }
 .bp5-dark .bp5-input.bp5-intent-primary:disabled,
 .bp5-dark .bp5-input.bp5-intent-primary.bp5-disabled {
@@ -7710,15 +7710,15 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-input.bp5-intent-success {
   box-shadow: 0 0 0 0 rgba(35, 133, 81, 0), 0 0 0 0 rgba(35, 133, 81, 0),
-    inset 0 0 0 1px #238551, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
+    inset 0 0 0 1px #15803D, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     inset 0 1px 1px rgba(17, 20, 24, 0.3);
 }
 .bp5-input.bp5-intent-success:focus {
-  box-shadow: inset 0 0 0 1px #238551, 0 0 0 2px rgba(35, 133, 81, 0.3),
+  box-shadow: inset 0 0 0 1px #15803D, 0 0 0 2px rgba(35, 133, 81, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-input.bp5-intent-success[readonly] {
-  box-shadow: inset 0 0 0 1px #238551;
+  box-shadow: inset 0 0 0 1px #15803D;
 }
 .bp5-input.bp5-intent-success:disabled,
 .bp5-input.bp5-intent-success.bp5-disabled {
@@ -7726,17 +7726,17 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-dark .bp5-input.bp5-intent-success {
   box-shadow: 0 0 0 0 rgba(50, 164, 103, 0), 0 0 0 0 rgba(50, 164, 103, 0),
-    0 0 0 0 rgba(50, 164, 103, 0), inset 0 0 0 1px #32a467,
+    0 0 0 0 rgba(50, 164, 103, 0), inset 0 0 0 1px #15803D,
     inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-input.bp5-intent-success:focus {
-  box-shadow: inset 0 0 0 1px #32a467, inset 0 0 0 1px #32a467,
+  box-shadow: inset 0 0 0 1px #15803D, inset 0 0 0 1px #15803D,
     0 0 0 2px rgba(50, 164, 103, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-input.bp5-intent-success[readonly] {
-  box-shadow: inset 0 0 0 1px #32a467;
+  box-shadow: inset 0 0 0 1px #15803D;
 }
 .bp5-dark .bp5-input.bp5-intent-success:disabled,
 .bp5-dark .bp5-input.bp5-intent-success.bp5-disabled {
@@ -7744,15 +7744,15 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-input.bp5-intent-warning {
   box-shadow: 0 0 0 0 rgba(200, 118, 25, 0), 0 0 0 0 rgba(200, 118, 25, 0),
-    inset 0 0 0 1px #c87619, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
+    inset 0 0 0 1px #B45309, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     inset 0 1px 1px rgba(17, 20, 24, 0.3);
 }
 .bp5-input.bp5-intent-warning:focus {
-  box-shadow: inset 0 0 0 1px #c87619, 0 0 0 2px rgba(200, 118, 25, 0.3),
+  box-shadow: inset 0 0 0 1px #B45309, 0 0 0 2px rgba(200, 118, 25, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-input.bp5-intent-warning[readonly] {
-  box-shadow: inset 0 0 0 1px #c87619;
+  box-shadow: inset 0 0 0 1px #B45309;
 }
 .bp5-input.bp5-intent-warning:disabled,
 .bp5-input.bp5-intent-warning.bp5-disabled {
@@ -7760,17 +7760,17 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-dark .bp5-input.bp5-intent-warning {
   box-shadow: 0 0 0 0 rgba(236, 154, 60, 0), 0 0 0 0 rgba(236, 154, 60, 0),
-    0 0 0 0 rgba(236, 154, 60, 0), inset 0 0 0 1px #ec9a3c,
+    0 0 0 0 rgba(236, 154, 60, 0), inset 0 0 0 1px #D5AA55,
     inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-input.bp5-intent-warning:focus {
-  box-shadow: inset 0 0 0 1px #ec9a3c, inset 0 0 0 1px #ec9a3c,
+  box-shadow: inset 0 0 0 1px #D5AA55, inset 0 0 0 1px #D5AA55,
     0 0 0 2px rgba(236, 154, 60, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-input.bp5-intent-warning[readonly] {
-  box-shadow: inset 0 0 0 1px #ec9a3c;
+  box-shadow: inset 0 0 0 1px #D5AA55;
 }
 .bp5-dark .bp5-input.bp5-intent-warning:disabled,
 .bp5-dark .bp5-input.bp5-intent-warning.bp5-disabled {
@@ -7778,15 +7778,15 @@ a.bp5-button.bp5-disabled {
 }
 .bp5-input.bp5-intent-danger {
   box-shadow: 0 0 0 0 rgba(205, 66, 70, 0), 0 0 0 0 rgba(205, 66, 70, 0),
-    inset 0 0 0 1px #cd4246, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
+    inset 0 0 0 1px #C0392B, inset 0 0 0 1px rgba(17, 20, 24, 0.2),
     inset 0 1px 1px rgba(17, 20, 24, 0.3);
 }
 .bp5-input.bp5-intent-danger:focus {
-  box-shadow: inset 0 0 0 1px #cd4246, 0 0 0 2px rgba(205, 66, 70, 0.3),
+  box-shadow: inset 0 0 0 1px #C0392B, 0 0 0 2px rgba(205, 66, 70, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-input.bp5-intent-danger[readonly] {
-  box-shadow: inset 0 0 0 1px #cd4246;
+  box-shadow: inset 0 0 0 1px #C0392B;
 }
 .bp5-input.bp5-intent-danger:disabled,
 .bp5-input.bp5-intent-danger.bp5-disabled {
@@ -8128,7 +8128,7 @@ form {
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-primary,
 .bp5-select.bp5-minimal select.bp5-intent-primary {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-primary:hover,
 .bp5-select.bp5-minimal select.bp5-intent-primary:hover,
@@ -8138,19 +8138,19 @@ form {
 .bp5-select.bp5-minimal select.bp5-intent-primary.bp5-active {
   background: none;
   box-shadow: none;
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-primary:hover,
 .bp5-select.bp5-minimal select.bp5-intent-primary:hover {
   background: rgba(45, 114, 210, 0.15);
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-primary:active,
 .bp5-select.bp5-minimal select.bp5-intent-primary:active,
 .bp5-html-select.bp5-minimal select.bp5-intent-primary.bp5-active,
 .bp5-select.bp5-minimal select.bp5-intent-primary.bp5-active {
   background: rgba(45, 114, 210, 0.3);
-  color: #184a90;
+  color: #121CA4;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-primary:disabled,
 .bp5-select.bp5-minimal select.bp5-intent-primary:disabled,
@@ -8173,20 +8173,20 @@ form {
   select.bp5-intent-primary
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #215db0;
+  stroke: #1E39D6;
 }
 .bp5-dark .bp5-html-select.bp5-minimal select.bp5-intent-primary,
 .bp5-html-select.bp5-minimal .bp5-dark select.bp5-intent-primary,
 .bp5-dark .bp5-select.bp5-minimal select.bp5-intent-primary,
 .bp5-select.bp5-minimal .bp5-dark select.bp5-intent-primary {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-html-select.bp5-minimal select.bp5-intent-primary:hover,
 .bp5-html-select.bp5-minimal .bp5-dark select.bp5-intent-primary:hover,
 .bp5-dark .bp5-select.bp5-minimal select.bp5-intent-primary:hover,
 .bp5-select.bp5-minimal .bp5-dark select.bp5-intent-primary:hover {
   background: rgba(45, 114, 210, 0.2);
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-html-select.bp5-minimal select.bp5-intent-primary:active,
 .bp5-html-select.bp5-minimal .bp5-dark select.bp5-intent-primary:active,
@@ -8197,7 +8197,7 @@ form {
 .bp5-dark .bp5-select.bp5-minimal select.bp5-intent-primary.bp5-active,
 .bp5-select.bp5-minimal .bp5-dark select.bp5-intent-primary.bp5-active {
   background: rgba(45, 114, 210, 0.3);
-  color: #99c4ff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-html-select.bp5-minimal select.bp5-intent-primary:disabled,
 .bp5-html-select.bp5-minimal .bp5-dark select.bp5-intent-primary:disabled,
@@ -8234,7 +8234,7 @@ form {
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-success,
 .bp5-select.bp5-minimal select.bp5-intent-success {
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-success:hover,
 .bp5-select.bp5-minimal select.bp5-intent-success:hover,
@@ -8244,12 +8244,12 @@ form {
 .bp5-select.bp5-minimal select.bp5-intent-success.bp5-active {
   background: none;
   box-shadow: none;
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-success:hover,
 .bp5-select.bp5-minimal select.bp5-intent-success:hover {
   background: rgba(35, 133, 81, 0.15);
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-success:active,
 .bp5-select.bp5-minimal select.bp5-intent-success:active,
@@ -8279,7 +8279,7 @@ form {
   select.bp5-intent-success
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #1c6e42;
+  stroke: #15803D;
 }
 .bp5-dark .bp5-html-select.bp5-minimal select.bp5-intent-success,
 .bp5-html-select.bp5-minimal .bp5-dark select.bp5-intent-success,
@@ -8340,7 +8340,7 @@ form {
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-warning,
 .bp5-select.bp5-minimal select.bp5-intent-warning {
-  color: #935610;
+  color: #B45309;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-warning:hover,
 .bp5-select.bp5-minimal select.bp5-intent-warning:hover,
@@ -8350,12 +8350,12 @@ form {
 .bp5-select.bp5-minimal select.bp5-intent-warning.bp5-active {
   background: none;
   box-shadow: none;
-  color: #935610;
+  color: #B45309;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-warning:hover,
 .bp5-select.bp5-minimal select.bp5-intent-warning:hover {
   background: rgba(200, 118, 25, 0.15);
-  color: #935610;
+  color: #B45309;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-warning:active,
 .bp5-select.bp5-minimal select.bp5-intent-warning:active,
@@ -8385,20 +8385,20 @@ form {
   select.bp5-intent-warning
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #935610;
+  stroke: #B45309;
 }
 .bp5-dark .bp5-html-select.bp5-minimal select.bp5-intent-warning,
 .bp5-html-select.bp5-minimal .bp5-dark select.bp5-intent-warning,
 .bp5-dark .bp5-select.bp5-minimal select.bp5-intent-warning,
 .bp5-select.bp5-minimal .bp5-dark select.bp5-intent-warning {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-html-select.bp5-minimal select.bp5-intent-warning:hover,
 .bp5-html-select.bp5-minimal .bp5-dark select.bp5-intent-warning:hover,
 .bp5-dark .bp5-select.bp5-minimal select.bp5-intent-warning:hover,
 .bp5-select.bp5-minimal .bp5-dark select.bp5-intent-warning:hover {
   background: rgba(200, 118, 25, 0.2);
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-html-select.bp5-minimal select.bp5-intent-warning:active,
 .bp5-html-select.bp5-minimal .bp5-dark select.bp5-intent-warning:active,
@@ -8446,7 +8446,7 @@ form {
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-danger,
 .bp5-select.bp5-minimal select.bp5-intent-danger {
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-danger:hover,
 .bp5-select.bp5-minimal select.bp5-intent-danger:hover,
@@ -8456,12 +8456,12 @@ form {
 .bp5-select.bp5-minimal select.bp5-intent-danger.bp5-active {
   background: none;
   box-shadow: none;
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-danger:hover,
 .bp5-select.bp5-minimal select.bp5-intent-danger:hover {
   background: rgba(205, 66, 70, 0.15);
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-html-select.bp5-minimal select.bp5-intent-danger:active,
 .bp5-select.bp5-minimal select.bp5-intent-danger:active,
@@ -8491,7 +8491,7 @@ form {
   select.bp5-intent-danger
   .bp5-button-spinner
   .bp5-spinner-head {
-  stroke: #ac2f33;
+  stroke: #C0392B;
 }
 .bp5-dark .bp5-html-select.bp5-minimal select.bp5-intent-danger,
 .bp5-html-select.bp5-minimal .bp5-dark select.bp5-intent-danger,
@@ -11520,7 +11520,7 @@ span.bp5-icon:empty.bp5-icon-large {
   .bp5-popover-target.bp5-popover-open
   > .bp5-menu-item[class*='bp5-intent-']:active {
   background-color: rgba(45, 114, 210, 0.1);
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-submenu
   .bp5-popover-target.bp5-popover-open
@@ -11581,7 +11581,7 @@ span.bp5-icon:empty.bp5-icon-large {
   .bp5-popover-target.bp5-popover-open
   > .bp5-menu-item[class*='bp5-intent-']:active
   .bp5-submenu-icon {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-submenu
   .bp5-popover-target.bp5-popover-open
@@ -11593,7 +11593,7 @@ span.bp5-icon:empty.bp5-icon-large {
   .bp5-popover-target.bp5-popover-open
   > .bp5-menu-item[class*='bp5-intent-']:active.bp5-intent-success {
   background-color: rgba(35, 133, 81, 0.1);
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-submenu
   .bp5-popover-target.bp5-popover-open
@@ -11640,7 +11640,7 @@ span.bp5-icon:empty.bp5-icon-large {
   .bp5-popover-target.bp5-popover-open
   > .bp5-menu-item[class*='bp5-intent-']:active.bp5-intent-warning {
   background-color: rgba(200, 118, 25, 0.1);
-  color: #935610;
+  color: #B45309;
 }
 .bp5-submenu
   .bp5-popover-target.bp5-popover-open
@@ -11687,7 +11687,7 @@ span.bp5-icon:empty.bp5-icon-large {
   .bp5-popover-target.bp5-popover-open
   > .bp5-menu-item[class*='bp5-intent-']:active.bp5-intent-danger {
   background-color: rgba(205, 66, 70, 0.1);
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-submenu
   .bp5-popover-target.bp5-popover-open
@@ -11750,7 +11750,7 @@ span.bp5-icon:empty.bp5-icon-large {
   .bp5-popover-target.bp5-popover-open
   > .bp5-menu-item[class*='bp5-intent-']:active {
   background-color: rgba(45, 114, 210, 0.2);
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark
   .bp5-submenu
@@ -11809,7 +11809,7 @@ span.bp5-icon:empty.bp5-icon-large {
   .bp5-popover-target.bp5-popover-open
   > .bp5-menu-item[class*='bp5-intent-']:active
   .bp5-submenu-icon {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark
   .bp5-submenu
@@ -11883,7 +11883,7 @@ span.bp5-icon:empty.bp5-icon-large {
   .bp5-popover-target.bp5-popover-open
   > .bp5-menu-item[class*='bp5-intent-']:active.bp5-intent-warning {
   background-color: rgba(200, 118, 25, 0.2);
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark
   .bp5-submenu
@@ -12108,7 +12108,7 @@ span.bp5-icon:empty.bp5-icon-large {
 }
 .bp5-menu-item.bp5-active {
   background-color: rgba(45, 114, 210, 0.1);
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-menu-item.bp5-active .bp5-menu-item-label {
   color: inherit;
@@ -12117,11 +12117,11 @@ span.bp5-icon:empty.bp5-icon-large {
 .bp5-menu-item.bp5-active .bp5-menu-item-icon,
 .bp5-menu-item.bp5-active .bp5-menu-item-selected-icon,
 .bp5-menu-item.bp5-active .bp5-submenu-icon {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-menu-item.bp5-active.bp5-intent-success {
   background-color: rgba(35, 133, 81, 0.1);
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-menu-item.bp5-active.bp5-intent-success::before,
 .bp5-menu-item.bp5-active.bp5-intent-success .bp5-menu-item-icon,
@@ -12130,7 +12130,7 @@ span.bp5-icon:empty.bp5-icon-large {
 }
 .bp5-menu-item.bp5-active.bp5-intent-warning {
   background-color: rgba(200, 118, 25, 0.1);
-  color: #935610;
+  color: #B45309;
 }
 .bp5-menu-item.bp5-active.bp5-intent-warning::before,
 .bp5-menu-item.bp5-active.bp5-intent-warning .bp5-menu-item-icon,
@@ -12139,7 +12139,7 @@ span.bp5-icon:empty.bp5-icon-large {
 }
 .bp5-menu-item.bp5-active.bp5-intent-danger {
   background-color: rgba(205, 66, 70, 0.1);
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-menu-item.bp5-active.bp5-intent-danger::before,
 .bp5-menu-item.bp5-active.bp5-intent-danger .bp5-menu-item-icon,
@@ -12176,7 +12176,7 @@ span.bp5-icon:empty.bp5-icon-large {
   color: rgba(95, 107, 124, 0.6) !important;
 }
 .bp5-menu-item.bp5-intent-primary {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-menu-item.bp5-intent-primary::before,
 .bp5-menu-item.bp5-intent-primary .bp5-menu-item-icon,
@@ -12191,10 +12191,10 @@ span.bp5-icon:empty.bp5-icon-large {
 .bp5-menu-item.bp5-intent-primary:active,
 .bp5-menu-item.bp5-intent-primary.bp5-active {
   background-color: rgba(45, 114, 210, 0.2);
-  color: #184a90;
+  color: #121CA4;
 }
 .bp5-menu-item.bp5-intent-success {
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-menu-item.bp5-intent-success::before,
 .bp5-menu-item.bp5-intent-success .bp5-menu-item-icon,
@@ -12212,7 +12212,7 @@ span.bp5-icon:empty.bp5-icon-large {
   color: #165a36;
 }
 .bp5-menu-item.bp5-intent-warning {
-  color: #935610;
+  color: #B45309;
 }
 .bp5-menu-item.bp5-intent-warning::before,
 .bp5-menu-item.bp5-intent-warning .bp5-menu-item-icon,
@@ -12230,7 +12230,7 @@ span.bp5-icon:empty.bp5-icon-large {
   color: #77450d;
 }
 .bp5-menu-item.bp5-intent-danger {
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-menu-item.bp5-intent-danger::before,
 .bp5-menu-item.bp5-intent-danger .bp5-menu-item-icon,
@@ -12373,13 +12373,13 @@ button.bp5-menu-item {
 }
 .bp5-dark .bp5-menu-item.bp5-active {
   background-color: rgba(45, 114, 210, 0.2);
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-menu-item.bp5-active::before,
 .bp5-dark .bp5-menu-item.bp5-active .bp5-menu-item-icon,
 .bp5-dark .bp5-menu-item.bp5-active .bp5-menu-item-selected-icon,
 .bp5-dark .bp5-menu-item.bp5-active .bp5-submenu-icon {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-menu-item.bp5-active.bp5-intent-success {
   background-color: rgba(35, 133, 81, 0.2);
@@ -12392,7 +12392,7 @@ button.bp5-menu-item {
 }
 .bp5-dark .bp5-menu-item.bp5-active.bp5-intent-warning {
   background-color: rgba(200, 118, 25, 0.2);
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-menu-item.bp5-active.bp5-intent-warning::before,
 .bp5-dark .bp5-menu-item.bp5-active.bp5-intent-warning .bp5-menu-item-icon,
@@ -12425,7 +12425,7 @@ button.bp5-menu-item {
   color: rgba(171, 179, 191, 0.6) !important;
 }
 .bp5-dark .bp5-menu-item.bp5-intent-primary {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-menu-item.bp5-intent-primary::before,
 .bp5-dark .bp5-menu-item.bp5-intent-primary .bp5-menu-item-icon,
@@ -12440,7 +12440,7 @@ button.bp5-menu-item {
 .bp5-dark .bp5-menu-item.bp5-intent-primary:active,
 .bp5-dark .bp5-menu-item.bp5-intent-primary.bp5-active {
   background-color: rgba(45, 114, 210, 0.3);
-  color: #99c4ff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-menu-item.bp5-intent-success {
   color: #72ca9b;
@@ -12461,7 +12461,7 @@ button.bp5-menu-item {
   color: #7cd7a2;
 }
 .bp5-dark .bp5-menu-item.bp5-intent-warning {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-menu-item.bp5-intent-warning::before,
 .bp5-dark .bp5-menu-item.bp5-intent-warning .bp5-menu-item-icon,
@@ -13286,19 +13286,19 @@ span.bp5-popover-target {
 }
 
 .bp5-progress-bar.bp5-intent-primary .bp5-progress-meter {
-  background-color: #2d72d2;
+  background-color: #1E39D6;
 }
 
 .bp5-progress-bar.bp5-intent-success .bp5-progress-meter {
-  background-color: #238551;
+  background-color: #15803D;
 }
 
 .bp5-progress-bar.bp5-intent-warning .bp5-progress-meter {
-  background-color: #c87619;
+  background-color: #B45309;
 }
 
 .bp5-progress-bar.bp5-intent-danger .bp5-progress-meter {
-  background-color: #cd4246;
+  background-color: #C0392B;
 }
 .bp5-section {
   overflow: hidden;
@@ -13526,10 +13526,10 @@ span.bp5-popover-target {
   border-color: rgba(255, 255, 255, 0.2);
 }
 .bp5-tooltip a {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-tooltip a:hover {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-tooltip a .bp5-icon,
 .bp5-tooltip a .bp5-icon-standard,
@@ -13571,7 +13571,7 @@ a > .bp5-tooltip .bp5-running-text code {
 .bp5-tooltip .bp5-icon.bp5-intent-primary,
 .bp5-tooltip .bp5-icon-standard.bp5-intent-primary,
 .bp5-tooltip .bp5-icon-large.bp5-intent-primary {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-tooltip .bp5-icon.bp5-intent-success,
 .bp5-tooltip .bp5-icon-standard.bp5-intent-success,
@@ -13581,7 +13581,7 @@ a > .bp5-tooltip .bp5-running-text code {
 .bp5-tooltip .bp5-icon.bp5-intent-warning,
 .bp5-tooltip .bp5-icon-standard.bp5-intent-warning,
 .bp5-tooltip .bp5-icon-large.bp5-intent-warning {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-tooltip .bp5-icon.bp5-intent-danger,
 .bp5-tooltip .bp5-icon-standard.bp5-intent-danger,
@@ -13663,11 +13663,11 @@ a > .bp5-tooltip .bp5-running-text code {
 }
 .bp5-tooltip.bp5-dark a,
 .bp5-dark .bp5-tooltip a {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-tooltip.bp5-dark a:hover,
 .bp5-dark .bp5-tooltip a:hover {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-tooltip.bp5-dark a .bp5-icon,
 .bp5-tooltip.bp5-dark a .bp5-icon-standard,
@@ -13693,7 +13693,7 @@ a > .bp5-tooltip.bp5-dark .bp5-code,
 a > .bp5-tooltip.bp5-dark .bp5-running-text code,
 a > .bp5-dark .bp5-tooltip .bp5-code,
 a > .bp5-dark .bp5-tooltip .bp5-running-text code {
-  color: #2d72d2;
+  color: #1E39D6;
 }
 .bp5-tooltip.bp5-dark .bp5-code-block,
 .bp5-tooltip.bp5-dark .bp5-running-text pre,
@@ -13734,7 +13734,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 .bp5-dark .bp5-tooltip .bp5-icon.bp5-intent-primary,
 .bp5-dark .bp5-tooltip .bp5-icon-standard.bp5-intent-primary,
 .bp5-dark .bp5-tooltip .bp5-icon-large.bp5-intent-primary {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-tooltip.bp5-dark .bp5-icon.bp5-intent-success,
 .bp5-tooltip.bp5-dark .bp5-icon-standard.bp5-intent-success,
@@ -13742,7 +13742,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 .bp5-dark .bp5-tooltip .bp5-icon.bp5-intent-success,
 .bp5-dark .bp5-tooltip .bp5-icon-standard.bp5-intent-success,
 .bp5-dark .bp5-tooltip .bp5-icon-large.bp5-intent-success {
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-tooltip.bp5-dark .bp5-icon.bp5-intent-warning,
 .bp5-tooltip.bp5-dark .bp5-icon-standard.bp5-intent-warning,
@@ -13750,7 +13750,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 .bp5-dark .bp5-tooltip .bp5-icon.bp5-intent-warning,
 .bp5-dark .bp5-tooltip .bp5-icon-standard.bp5-intent-warning,
 .bp5-dark .bp5-tooltip .bp5-icon-large.bp5-intent-warning {
-  color: #935610;
+  color: #B45309;
 }
 .bp5-tooltip.bp5-dark .bp5-icon.bp5-intent-danger,
 .bp5-tooltip.bp5-dark .bp5-icon-standard.bp5-intent-danger,
@@ -13758,14 +13758,14 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 .bp5-dark .bp5-tooltip .bp5-icon.bp5-intent-danger,
 .bp5-dark .bp5-tooltip .bp5-icon-standard.bp5-intent-danger,
 .bp5-dark .bp5-tooltip .bp5-icon-large.bp5-intent-danger {
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-tooltip.bp5-intent-primary .bp5-popover-content {
-  background: #2d72d2;
+  background: #1E39D6;
   color: #ffffff;
 }
 .bp5-tooltip.bp5-intent-primary .bp5-popover-arrow-fill {
-  fill: #2d72d2;
+  fill: #1E39D6;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-tooltip.bp5-intent-primary .bp5-popover-arrow-fill {
@@ -13773,11 +13773,11 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   }
 }
 .bp5-tooltip.bp5-intent-success .bp5-popover-content {
-  background: #238551;
+  background: #15803D;
   color: #ffffff;
 }
 .bp5-tooltip.bp5-intent-success .bp5-popover-arrow-fill {
-  fill: #238551;
+  fill: #15803D;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-tooltip.bp5-intent-success .bp5-popover-arrow-fill {
@@ -13785,11 +13785,11 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   }
 }
 .bp5-tooltip.bp5-intent-warning .bp5-popover-content {
-  background: #c87619;
+  background: #B45309;
   color: #ffffff;
 }
 .bp5-tooltip.bp5-intent-warning .bp5-popover-arrow-fill {
-  fill: #c87619;
+  fill: #B45309;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-tooltip.bp5-intent-warning .bp5-popover-arrow-fill {
@@ -13797,11 +13797,11 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   }
 }
 .bp5-tooltip.bp5-intent-danger .bp5-popover-content {
-  background: #cd4246;
+  background: #C0392B;
   color: #ffffff;
 }
 .bp5-tooltip.bp5-intent-danger .bp5-popover-arrow-fill {
-  fill: #cd4246;
+  fill: #C0392B;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-tooltip.bp5-intent-danger .bp5-popover-arrow-fill {
@@ -13860,16 +13860,16 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   background: rgba(17, 20, 24, 0.5);
 }
 .bp5-slider-progress.bp5-intent-primary {
-  background-color: #2d72d2;
+  background-color: #1E39D6;
 }
 .bp5-slider-progress.bp5-intent-success {
-  background-color: #238551;
+  background-color: #15803D;
 }
 .bp5-slider-progress.bp5-intent-warning {
-  background-color: #c87619;
+  background-color: #B45309;
 }
 .bp5-slider-progress.bp5-intent-danger {
-  background-color: #cd4246;
+  background-color: #C0392B;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-slider-progress {
@@ -14112,19 +14112,19 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 }
 
 .bp5-spinner.bp5-intent-primary .bp5-spinner-head {
-  stroke: #2d72d2;
+  stroke: #1E39D6;
 }
 
 .bp5-spinner.bp5-intent-success .bp5-spinner-head {
-  stroke: #238551;
+  stroke: #15803D;
 }
 
 .bp5-spinner.bp5-intent-warning .bp5-spinner-head {
-  stroke: #c87619;
+  stroke: #B45309;
 }
 
 .bp5-spinner.bp5-intent-danger .bp5-spinner-head {
-  stroke: #cd4246;
+  stroke: #C0392B;
 }
 .bp5-tabs:not(.bp5-vertical).bp5-fill {
   height: 100%;
@@ -14224,11 +14224,11 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 }
 .bp5-tab[aria-selected='true'] {
   border-radius: 0;
-  box-shadow: inset 0 -3px 0 #215db0;
+  box-shadow: inset 0 -3px 0 #1E39D6;
 }
 .bp5-tab[aria-selected='true'],
 .bp5-tab:not([aria-disabled='true']):hover {
-  color: #215db0;
+  color: #1E39D6;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-tab[aria-selected='true'],
@@ -14270,7 +14270,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   transition-timing-function: cubic-bezier(0.4, 1, 0.75, 0.9);
 }
 .bp5-tab-indicator-wrapper .bp5-tab-indicator {
-  background-color: #215db0;
+  background-color: #1E39D6;
   bottom: 0;
   height: 3px;
   left: 0;
@@ -14301,11 +14301,11 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   }
 }
 .bp5-dark .bp5-tab[aria-selected='true'] {
-  box-shadow: inset 0 -3px 0 #8abbff;
+  box-shadow: inset 0 -3px 0 #8FA0EC;
 }
 .bp5-dark .bp5-tab[aria-selected='true'],
 .bp5-dark .bp5-tab:not([aria-disabled='true']):hover {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-dark .bp5-tab[aria-selected='true'],
@@ -14314,7 +14314,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   }
 }
 .bp5-dark .bp5-tab-indicator {
-  background-color: #8abbff;
+  background-color: #8FA0EC;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-dark .bp5-tab-indicator {
@@ -14430,15 +14430,15 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   padding-right: 12px;
 }
 .bp5-tag.bp5-intent-primary {
-  background: #2d72d2;
+  background: #1E39D6;
   color: #ffffff;
 }
 .bp5-tag.bp5-intent-primary.bp5-interactive:hover {
-  background-color: #215db0;
+  background-color: #1E39D6;
 }
 .bp5-tag.bp5-intent-primary.bp5-interactive:active,
 .bp5-tag.bp5-intent-primary.bp5-interactive.bp5-active {
-  background-color: #184a90;
+  background-color: #121CA4;
 }
 .bp5-tag.bp5-intent-primary .bp5-tag-remove {
   color: rgba(255, 255, 255, 0.7);
@@ -14448,11 +14448,11 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   color: #ffffff;
 }
 .bp5-tag.bp5-intent-success {
-  background: #238551;
+  background: #15803D;
   color: #ffffff;
 }
 .bp5-tag.bp5-intent-success.bp5-interactive:hover {
-  background-color: #1c6e42;
+  background-color: #15803D;
 }
 .bp5-tag.bp5-intent-success.bp5-interactive:active,
 .bp5-tag.bp5-intent-success.bp5-interactive.bp5-active {
@@ -14466,15 +14466,15 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   color: #ffffff;
 }
 .bp5-tag.bp5-intent-warning {
-  background: #fbb360;
+  background: #D5AA55;
   color: #1c2127;
 }
 .bp5-tag.bp5-intent-warning.bp5-interactive:hover {
-  background-color: #ec9a3c;
+  background-color: #D5AA55;
 }
 .bp5-tag.bp5-intent-warning.bp5-interactive:active,
 .bp5-tag.bp5-intent-warning.bp5-interactive.bp5-active {
-  background-color: #c87619;
+  background-color: #B45309;
 }
 .bp5-tag.bp5-intent-warning .bp5-tag-remove {
   color: rgba(28, 33, 39, 0.7);
@@ -14484,11 +14484,11 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   color: #1c2127;
 }
 .bp5-tag.bp5-intent-danger {
-  background: #cd4246;
+  background: #C0392B;
   color: #ffffff;
 }
 .bp5-tag.bp5-intent-danger.bp5-interactive:hover {
-  background-color: #ac2f33;
+  background-color: #C0392B;
 }
 .bp5-tag.bp5-intent-danger.bp5-interactive:active,
 .bp5-tag.bp5-intent-danger.bp5-interactive.bp5-active {
@@ -14565,37 +14565,37 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 }
 .bp5-tag.bp5-minimal.bp5-intent-primary {
   background-color: rgba(45, 114, 210, 0.1);
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-tag.bp5-minimal.bp5-intent-primary > .bp5-icon,
 .bp5-tag.bp5-minimal.bp5-intent-primary .bp5-icon-standard,
 .bp5-tag.bp5-minimal.bp5-intent-primary .bp5-icon-large {
-  fill: #215db0;
+  fill: #1E39D6;
 }
 .bp5-tag.bp5-minimal.bp5-intent-primary.bp5-interactive:hover {
   background-color: rgba(45, 114, 210, 0.2);
-  color: #184a90;
+  color: #121CA4;
 }
 .bp5-tag.bp5-minimal.bp5-intent-primary.bp5-interactive:active,
 .bp5-tag.bp5-minimal.bp5-intent-primary.bp5-interactive.bp5-active {
   background-color: rgba(45, 114, 210, 0.3);
-  color: #184a90;
+  color: #121CA4;
 }
 .bp5-tag.bp5-minimal.bp5-intent-primary .bp5-tag-remove {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-tag.bp5-minimal.bp5-intent-primary .bp5-tag-remove:hover,
 .bp5-tag.bp5-minimal.bp5-intent-primary .bp5-tag-remove:active {
-  color: #184a90;
+  color: #121CA4;
 }
 .bp5-tag.bp5-minimal.bp5-intent-success {
   background-color: rgba(35, 133, 81, 0.1);
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-tag.bp5-minimal.bp5-intent-success > .bp5-icon,
 .bp5-tag.bp5-minimal.bp5-intent-success .bp5-icon-standard,
 .bp5-tag.bp5-minimal.bp5-intent-success .bp5-icon-large {
-  fill: #1c6e42;
+  fill: #15803D;
 }
 .bp5-tag.bp5-minimal.bp5-intent-success.bp5-interactive:hover {
   background-color: rgba(35, 133, 81, 0.2);
@@ -14607,7 +14607,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   color: #165a36;
 }
 .bp5-tag.bp5-minimal.bp5-intent-success .bp5-tag-remove {
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-tag.bp5-minimal.bp5-intent-success .bp5-tag-remove:hover,
 .bp5-tag.bp5-minimal.bp5-intent-success .bp5-tag-remove:active {
@@ -14615,12 +14615,12 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 }
 .bp5-tag.bp5-minimal.bp5-intent-warning {
   background-color: rgba(200, 118, 25, 0.1);
-  color: #935610;
+  color: #B45309;
 }
 .bp5-tag.bp5-minimal.bp5-intent-warning > .bp5-icon,
 .bp5-tag.bp5-minimal.bp5-intent-warning .bp5-icon-standard,
 .bp5-tag.bp5-minimal.bp5-intent-warning .bp5-icon-large {
-  fill: #935610;
+  fill: #B45309;
 }
 .bp5-tag.bp5-minimal.bp5-intent-warning.bp5-interactive:hover {
   background-color: rgba(200, 118, 25, 0.2);
@@ -14632,7 +14632,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   color: #77450d;
 }
 .bp5-tag.bp5-minimal.bp5-intent-warning .bp5-tag-remove {
-  color: #935610;
+  color: #B45309;
 }
 .bp5-tag.bp5-minimal.bp5-intent-warning .bp5-tag-remove:hover,
 .bp5-tag.bp5-minimal.bp5-intent-warning .bp5-tag-remove:active {
@@ -14640,12 +14640,12 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 }
 .bp5-tag.bp5-minimal.bp5-intent-danger {
   background-color: rgba(205, 66, 70, 0.1);
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-tag.bp5-minimal.bp5-intent-danger > .bp5-icon,
 .bp5-tag.bp5-minimal.bp5-intent-danger .bp5-icon-standard,
 .bp5-tag.bp5-minimal.bp5-intent-danger .bp5-icon-large {
-  fill: #ac2f33;
+  fill: #C0392B;
 }
 .bp5-tag.bp5-minimal.bp5-intent-danger.bp5-interactive:hover {
   background-color: rgba(205, 66, 70, 0.2);
@@ -14657,7 +14657,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   color: #8e292c;
 }
 .bp5-tag.bp5-minimal.bp5-intent-danger .bp5-tag-remove {
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-tag.bp5-minimal.bp5-intent-danger .bp5-tag-remove:hover,
 .bp5-tag.bp5-minimal.bp5-intent-danger .bp5-tag-remove:active {
@@ -14665,23 +14665,23 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 }
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-primary {
   background-color: rgba(45, 114, 210, 0.2);
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-primary.bp5-interactive:hover {
   background-color: rgba(45, 114, 210, 0.3);
-  color: #99c4ff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-primary.bp5-interactive:active,
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-primary.bp5-interactive.bp5-active {
   background-color: rgba(45, 114, 210, 0.35);
-  color: #99c4ff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-primary .bp5-tag-remove {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-primary .bp5-tag-remove:hover,
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-primary .bp5-tag-remove:active {
-  color: #99c4ff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-success {
   background-color: rgba(35, 133, 81, 0.2);
@@ -14705,7 +14705,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 }
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-warning {
   background-color: rgba(200, 118, 25, 0.2);
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-warning.bp5-interactive:hover {
   background-color: rgba(200, 118, 25, 0.3);
@@ -14717,7 +14717,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   color: #f5c186;
 }
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-warning .bp5-tag-remove {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-warning .bp5-tag-remove:hover,
 .bp5-dark .bp5-tag.bp5-minimal.bp5-intent-warning .bp5-tag-remove:active {
@@ -15292,39 +15292,39 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   background: none;
 }
 .bp5-compound-tag.bp5-intent-primary .bp5-compound-tag-left {
-  background-color: #215db0;
+  background-color: #1E39D6;
 }
 .bp5-compound-tag.bp5-intent-primary .bp5-compound-tag-right {
-  background-color: #2d72d2;
+  background-color: #1E39D6;
 }
 .bp5-compound-tag.bp5-intent-primary.bp5-interactive:hover
   .bp5-compound-tag-left {
-  background-color: #184a90;
+  background-color: #121CA4;
 }
 .bp5-compound-tag.bp5-intent-primary.bp5-interactive:hover
   .bp5-compound-tag-right {
-  background-color: #215db0;
+  background-color: #1E39D6;
 }
 .bp5-compound-tag.bp5-intent-primary.bp5-interactive:active
   .bp5-compound-tag-left,
 .bp5-compound-tag.bp5-intent-primary.bp5-interactive.bp5-active
   .bp5-compound-tag-left {
-  background-color: #11376b;
+  background-color: #0E1340;
 }
 .bp5-compound-tag.bp5-intent-primary.bp5-interactive:active
   .bp5-compound-tag-right,
 .bp5-compound-tag.bp5-intent-primary.bp5-interactive.bp5-active
   .bp5-compound-tag-right {
-  background-color: #184a90;
+  background-color: #121CA4;
 }
 .bp5-compound-tag.bp5-intent-success {
   background: none;
 }
 .bp5-compound-tag.bp5-intent-success .bp5-compound-tag-left {
-  background-color: #1c6e42;
+  background-color: #15803D;
 }
 .bp5-compound-tag.bp5-intent-success .bp5-compound-tag-right {
-  background-color: #238551;
+  background-color: #15803D;
 }
 .bp5-compound-tag.bp5-intent-success.bp5-interactive:hover
   .bp5-compound-tag-left {
@@ -15332,7 +15332,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 }
 .bp5-compound-tag.bp5-intent-success.bp5-interactive:hover
   .bp5-compound-tag-right {
-  background-color: #1c6e42;
+  background-color: #15803D;
 }
 .bp5-compound-tag.bp5-intent-success.bp5-interactive:active
   .bp5-compound-tag-left,
@@ -15350,39 +15350,39 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   background: none;
 }
 .bp5-compound-tag.bp5-intent-warning .bp5-compound-tag-left {
-  background-color: #ec9a3c;
+  background-color: #D5AA55;
 }
 .bp5-compound-tag.bp5-intent-warning .bp5-compound-tag-right {
-  background-color: #fbb360;
+  background-color: #D5AA55;
 }
 .bp5-compound-tag.bp5-intent-warning.bp5-interactive:hover
   .bp5-compound-tag-left {
-  background-color: #c87619;
+  background-color: #B45309;
 }
 .bp5-compound-tag.bp5-intent-warning.bp5-interactive:hover
   .bp5-compound-tag-right {
-  background-color: #ec9a3c;
+  background-color: #D5AA55;
 }
 .bp5-compound-tag.bp5-intent-warning.bp5-interactive:active
   .bp5-compound-tag-left,
 .bp5-compound-tag.bp5-intent-warning.bp5-interactive.bp5-active
   .bp5-compound-tag-left {
-  background-color: #935610;
+  background-color: #B45309;
 }
 .bp5-compound-tag.bp5-intent-warning.bp5-interactive:active
   .bp5-compound-tag-right,
 .bp5-compound-tag.bp5-intent-warning.bp5-interactive.bp5-active
   .bp5-compound-tag-right {
-  background-color: #c87619;
+  background-color: #B45309;
 }
 .bp5-compound-tag.bp5-intent-danger {
   background: none;
 }
 .bp5-compound-tag.bp5-intent-danger .bp5-compound-tag-left {
-  background-color: #ac2f33;
+  background-color: #C0392B;
 }
 .bp5-compound-tag.bp5-intent-danger .bp5-compound-tag-right {
-  background-color: #cd4246;
+  background-color: #C0392B;
 }
 .bp5-compound-tag.bp5-intent-danger.bp5-interactive:hover
   .bp5-compound-tag-left {
@@ -15390,7 +15390,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 }
 .bp5-compound-tag.bp5-intent-danger.bp5-interactive:hover
   .bp5-compound-tag-right {
-  background-color: #ac2f33;
+  background-color: #C0392B;
 }
 .bp5-compound-tag.bp5-intent-danger.bp5-interactive:active
   .bp5-compound-tag-left,
@@ -15524,23 +15524,23 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 }
 .bp5-tag-input.bp5-active {
   background-color: #ffffff;
-  box-shadow: inset 0 0 0 1px #2d72d2, 0 0 0 2px rgba(45, 114, 210, 0.3),
+  box-shadow: inset 0 0 0 1px #1E39D6, 0 0 0 2px rgba(45, 114, 210, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-tag-input.bp5-active.bp5-intent-primary {
-  box-shadow: inset 0 0 0 1px #2d72d2, 0 0 0 2px rgba(45, 114, 210, 0.3),
+  box-shadow: inset 0 0 0 1px #1E39D6, 0 0 0 2px rgba(45, 114, 210, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-tag-input.bp5-active.bp5-intent-success {
-  box-shadow: inset 0 0 0 1px #238551, 0 0 0 2px rgba(35, 133, 81, 0.3),
+  box-shadow: inset 0 0 0 1px #15803D, 0 0 0 2px rgba(35, 133, 81, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-tag-input.bp5-active.bp5-intent-warning {
-  box-shadow: inset 0 0 0 1px #c87619, 0 0 0 2px rgba(200, 118, 25, 0.3),
+  box-shadow: inset 0 0 0 1px #B45309, 0 0 0 2px rgba(200, 118, 25, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-tag-input.bp5-active.bp5-intent-danger {
-  box-shadow: inset 0 0 0 1px #cd4246, 0 0 0 2px rgba(205, 66, 70, 0.3),
+  box-shadow: inset 0 0 0 1px #C0392B, 0 0 0 2px rgba(205, 66, 70, 0.3),
     inset 0 1px 1px rgba(17, 20, 24, 0.2);
 }
 .bp5-dark .bp5-tag-input .bp5-tag-input-icon,
@@ -15566,25 +15566,25 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 .bp5-dark .bp5-tag-input.bp5-active,
 .bp5-tag-input.bp5-dark.bp5-active {
   background-color: rgba(17, 20, 24, 0.3);
-  box-shadow: inset 0 0 0 1px #4c90f0, inset 0 0 0 1px #4c90f0,
+  box-shadow: inset 0 0 0 1px #1E39D6, inset 0 0 0 1px #1E39D6,
     0 0 0 2px rgba(76, 144, 240, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-tag-input.bp5-active.bp5-intent-primary,
 .bp5-tag-input.bp5-dark.bp5-active.bp5-intent-primary {
-  box-shadow: inset 0 0 0 1px #4c90f0, 0 0 0 2px rgba(76, 144, 240, 0.3),
+  box-shadow: inset 0 0 0 1px #1E39D6, 0 0 0 2px rgba(76, 144, 240, 0.3),
     inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-tag-input.bp5-active.bp5-intent-success,
 .bp5-tag-input.bp5-dark.bp5-active.bp5-intent-success {
-  box-shadow: inset 0 0 0 1px #32a467, 0 0 0 2px rgba(50, 164, 103, 0.3),
+  box-shadow: inset 0 0 0 1px #15803D, 0 0 0 2px rgba(50, 164, 103, 0.3),
     inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
 .bp5-dark .bp5-tag-input.bp5-active.bp5-intent-warning,
 .bp5-tag-input.bp5-dark.bp5-active.bp5-intent-warning {
-  box-shadow: inset 0 0 0 1px #ec9a3c, 0 0 0 2px rgba(236, 154, 60, 0.3),
+  box-shadow: inset 0 0 0 1px #D5AA55, 0 0 0 2px rgba(236, 154, 60, 0.3),
     inset 0 0 0 1px rgba(255, 255, 255, 0.2),
     inset 0 -1px 1px 0 rgba(255, 255, 255, 0.3);
 }
@@ -15719,22 +15719,22 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   color: #ffffff;
 }
 .bp5-toast.bp5-intent-primary {
-  background-color: #2d72d2;
+  background-color: #1E39D6;
   color: #ffffff;
 }
 .bp5-toast.bp5-intent-primary .bp5-icon:first-child {
   color: rgba(255, 255, 255, 0.7);
 }
 .bp5-toast.bp5-intent-primary .bp5-button {
-  background-color: #2d72d2 !important;
+  background-color: #1E39D6 !important;
   color: #ffffff !important;
 }
 .bp5-toast.bp5-intent-primary .bp5-button:hover {
-  background-color: #215db0 !important;
+  background-color: #1E39D6 !important;
   color: #ffffff !important;
 }
 .bp5-toast.bp5-intent-primary .bp5-button:active {
-  background-color: #184a90 !important;
+  background-color: #121CA4 !important;
   color: #ffffff !important;
 }
 .bp5-toast.bp5-intent-primary .bp5-button:focus {
@@ -15744,18 +15744,18 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   color: rgba(255, 255, 255, 0.7) !important;
 }
 .bp5-toast.bp5-intent-success {
-  background-color: #238551;
+  background-color: #15803D;
   color: #ffffff;
 }
 .bp5-toast.bp5-intent-success .bp5-icon:first-child {
   color: rgba(255, 255, 255, 0.7);
 }
 .bp5-toast.bp5-intent-success .bp5-button {
-  background-color: #238551 !important;
+  background-color: #15803D !important;
   color: #ffffff !important;
 }
 .bp5-toast.bp5-intent-success .bp5-button:hover {
-  background-color: #1c6e42 !important;
+  background-color: #15803D !important;
   color: #ffffff !important;
 }
 .bp5-toast.bp5-intent-success .bp5-button:active {
@@ -15769,22 +15769,22 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   color: rgba(255, 255, 255, 0.7) !important;
 }
 .bp5-toast.bp5-intent-warning {
-  background-color: #fbb360;
+  background-color: #D5AA55;
   color: #1c2127;
 }
 .bp5-toast.bp5-intent-warning .bp5-icon:first-child {
   color: rgba(28, 33, 39, 0.7);
 }
 .bp5-toast.bp5-intent-warning .bp5-button {
-  background-color: #fbb360 !important;
+  background-color: #D5AA55 !important;
   color: #1c2127 !important;
 }
 .bp5-toast.bp5-intent-warning .bp5-button:hover {
-  background-color: #ec9a3c !important;
+  background-color: #D5AA55 !important;
   color: #1c2127 !important;
 }
 .bp5-toast.bp5-intent-warning .bp5-button:active {
-  background-color: #c87619 !important;
+  background-color: #B45309 !important;
   color: #1c2127 !important;
 }
 .bp5-toast.bp5-intent-warning .bp5-button:focus {
@@ -15794,18 +15794,18 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   color: rgba(28, 33, 39, 0.7) !important;
 }
 .bp5-toast.bp5-intent-danger {
-  background-color: #cd4246;
+  background-color: #C0392B;
   color: #ffffff;
 }
 .bp5-toast.bp5-intent-danger .bp5-icon:first-child {
   color: rgba(255, 255, 255, 0.7);
 }
 .bp5-toast.bp5-intent-danger .bp5-button {
-  background-color: #cd4246 !important;
+  background-color: #C0392B !important;
   color: #ffffff !important;
 }
 .bp5-toast.bp5-intent-danger .bp5-button:hover {
-  background-color: #ac2f33 !important;
+  background-color: #C0392B !important;
   color: #ffffff !important;
 }
 .bp5-toast.bp5-intent-danger .bp5-button:active {
@@ -15946,10 +15946,10 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   border-color: rgba(255, 255, 255, 0.2);
 }
 .bp5-tooltip a {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-tooltip a:hover {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-tooltip a .bp5-icon,
 .bp5-tooltip a .bp5-icon-standard,
@@ -15991,7 +15991,7 @@ a > .bp5-tooltip .bp5-running-text code {
 .bp5-tooltip .bp5-icon.bp5-intent-primary,
 .bp5-tooltip .bp5-icon-standard.bp5-intent-primary,
 .bp5-tooltip .bp5-icon-large.bp5-intent-primary {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-tooltip .bp5-icon.bp5-intent-success,
 .bp5-tooltip .bp5-icon-standard.bp5-intent-success,
@@ -16001,7 +16001,7 @@ a > .bp5-tooltip .bp5-running-text code {
 .bp5-tooltip .bp5-icon.bp5-intent-warning,
 .bp5-tooltip .bp5-icon-standard.bp5-intent-warning,
 .bp5-tooltip .bp5-icon-large.bp5-intent-warning {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-tooltip .bp5-icon.bp5-intent-danger,
 .bp5-tooltip .bp5-icon-standard.bp5-intent-danger,
@@ -16083,11 +16083,11 @@ a > .bp5-tooltip .bp5-running-text code {
 }
 .bp5-tooltip.bp5-dark a,
 .bp5-dark .bp5-tooltip a {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-tooltip.bp5-dark a:hover,
 .bp5-dark .bp5-tooltip a:hover {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-tooltip.bp5-dark a .bp5-icon,
 .bp5-tooltip.bp5-dark a .bp5-icon-standard,
@@ -16113,7 +16113,7 @@ a > .bp5-tooltip.bp5-dark .bp5-code,
 a > .bp5-tooltip.bp5-dark .bp5-running-text code,
 a > .bp5-dark .bp5-tooltip .bp5-code,
 a > .bp5-dark .bp5-tooltip .bp5-running-text code {
-  color: #2d72d2;
+  color: #1E39D6;
 }
 .bp5-tooltip.bp5-dark .bp5-code-block,
 .bp5-tooltip.bp5-dark .bp5-running-text pre,
@@ -16154,7 +16154,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 .bp5-dark .bp5-tooltip .bp5-icon.bp5-intent-primary,
 .bp5-dark .bp5-tooltip .bp5-icon-standard.bp5-intent-primary,
 .bp5-dark .bp5-tooltip .bp5-icon-large.bp5-intent-primary {
-  color: #215db0;
+  color: #1E39D6;
 }
 .bp5-tooltip.bp5-dark .bp5-icon.bp5-intent-success,
 .bp5-tooltip.bp5-dark .bp5-icon-standard.bp5-intent-success,
@@ -16162,7 +16162,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 .bp5-dark .bp5-tooltip .bp5-icon.bp5-intent-success,
 .bp5-dark .bp5-tooltip .bp5-icon-standard.bp5-intent-success,
 .bp5-dark .bp5-tooltip .bp5-icon-large.bp5-intent-success {
-  color: #1c6e42;
+  color: #15803D;
 }
 .bp5-tooltip.bp5-dark .bp5-icon.bp5-intent-warning,
 .bp5-tooltip.bp5-dark .bp5-icon-standard.bp5-intent-warning,
@@ -16170,7 +16170,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 .bp5-dark .bp5-tooltip .bp5-icon.bp5-intent-warning,
 .bp5-dark .bp5-tooltip .bp5-icon-standard.bp5-intent-warning,
 .bp5-dark .bp5-tooltip .bp5-icon-large.bp5-intent-warning {
-  color: #935610;
+  color: #B45309;
 }
 .bp5-tooltip.bp5-dark .bp5-icon.bp5-intent-danger,
 .bp5-tooltip.bp5-dark .bp5-icon-standard.bp5-intent-danger,
@@ -16178,14 +16178,14 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 .bp5-dark .bp5-tooltip .bp5-icon.bp5-intent-danger,
 .bp5-dark .bp5-tooltip .bp5-icon-standard.bp5-intent-danger,
 .bp5-dark .bp5-tooltip .bp5-icon-large.bp5-intent-danger {
-  color: #ac2f33;
+  color: #C0392B;
 }
 .bp5-tooltip.bp5-intent-primary .bp5-popover-content {
-  background: #2d72d2;
+  background: #1E39D6;
   color: #ffffff;
 }
 .bp5-tooltip.bp5-intent-primary .bp5-popover-arrow-fill {
-  fill: #2d72d2;
+  fill: #1E39D6;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-tooltip.bp5-intent-primary .bp5-popover-arrow-fill {
@@ -16193,11 +16193,11 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   }
 }
 .bp5-tooltip.bp5-intent-success .bp5-popover-content {
-  background: #238551;
+  background: #15803D;
   color: #ffffff;
 }
 .bp5-tooltip.bp5-intent-success .bp5-popover-arrow-fill {
-  fill: #238551;
+  fill: #15803D;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-tooltip.bp5-intent-success .bp5-popover-arrow-fill {
@@ -16205,11 +16205,11 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   }
 }
 .bp5-tooltip.bp5-intent-warning .bp5-popover-content {
-  background: #c87619;
+  background: #B45309;
   color: #ffffff;
 }
 .bp5-tooltip.bp5-intent-warning .bp5-popover-arrow-fill {
-  fill: #c87619;
+  fill: #B45309;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-tooltip.bp5-intent-warning .bp5-popover-arrow-fill {
@@ -16217,11 +16217,11 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   }
 }
 .bp5-tooltip.bp5-intent-danger .bp5-popover-content {
-  background: #cd4246;
+  background: #C0392B;
   color: #ffffff;
 }
 .bp5-tooltip.bp5-intent-danger .bp5-popover-arrow-fill {
-  fill: #cd4246;
+  fill: #C0392B;
 }
 @media (forced-colors: active) and (prefers-color-scheme: dark) {
   .bp5-tooltip.bp5-intent-danger .bp5-popover-arrow-fill {
@@ -16241,22 +16241,22 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 .bp5-tree .bp5-icon.bp5-intent-primary,
 .bp5-tree .bp5-icon-standard.bp5-intent-primary,
 .bp5-tree .bp5-icon-large.bp5-intent-primary {
-  color: #2d72d2;
+  color: #1E39D6;
 }
 .bp5-tree .bp5-icon.bp5-intent-success,
 .bp5-tree .bp5-icon-standard.bp5-intent-success,
 .bp5-tree .bp5-icon-large.bp5-intent-success {
-  color: #238551;
+  color: #15803D;
 }
 .bp5-tree .bp5-icon.bp5-intent-warning,
 .bp5-tree .bp5-icon-standard.bp5-intent-warning,
 .bp5-tree .bp5-icon-large.bp5-intent-warning {
-  color: #c87619;
+  color: #B45309;
 }
 .bp5-tree .bp5-icon.bp5-intent-danger,
 .bp5-tree .bp5-icon-standard.bp5-intent-danger,
 .bp5-tree .bp5-icon-large.bp5-intent-danger {
-  color: #cd4246;
+  color: #C0392B;
 }
 
 .bp5-tree-node-list {
@@ -16448,7 +16448,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 }
 
 .bp5-tree-node.bp5-tree-node-selected > .bp5-tree-node-content {
-  background-color: #2d72d2;
+  background-color: #1E39D6;
 }
 .bp5-tree-node.bp5-tree-node-selected > .bp5-tree-node-content,
 .bp5-tree-node.bp5-tree-node-selected > .bp5-tree-node-content .bp5-icon,
@@ -16489,7 +16489,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 .bp5-dark .bp5-tree .bp5-icon.bp5-intent-primary,
 .bp5-dark .bp5-tree .bp5-icon-standard.bp5-intent-primary,
 .bp5-dark .bp5-tree .bp5-icon-large.bp5-intent-primary {
-  color: #8abbff;
+  color: #8FA0EC;
 }
 .bp5-dark .bp5-tree .bp5-icon.bp5-intent-success,
 .bp5-dark .bp5-tree .bp5-icon-standard.bp5-intent-success,
@@ -16499,7 +16499,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
 .bp5-dark .bp5-tree .bp5-icon.bp5-intent-warning,
 .bp5-dark .bp5-tree .bp5-icon-standard.bp5-intent-warning,
 .bp5-dark .bp5-tree .bp5-icon-large.bp5-intent-warning {
-  color: #fbb360;
+  color: #D5AA55;
 }
 .bp5-dark .bp5-tree .bp5-icon.bp5-intent-danger,
 .bp5-dark .bp5-tree .bp5-icon-standard.bp5-intent-danger,
@@ -16510,7 +16510,7 @@ a > .bp5-dark .bp5-tooltip .bp5-running-text code {
   color: #f6f7f9;
 }
 .bp5-dark .bp5-tree-node.bp5-tree-node-selected > .bp5-tree-node-content {
-  background-color: #2d72d2;
+  background-color: #1E39D6;
 }
 .bp5-dark
   .bp5-tree-node.bp5-tree-node-selected

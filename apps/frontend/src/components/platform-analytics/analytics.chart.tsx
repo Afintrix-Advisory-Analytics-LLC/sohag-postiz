@@ -17,7 +17,7 @@ export const AnalyticsChart: FC<{
   className?: string;
 }> = ({ metric, className }) => {
   const t = useT();
-  const [mode] = useCookie('mode', 'dark');
+  const [mode] = useCookie('mode', 'light');
   const ref = useRef<HTMLCanvasElement>(null);
 
   const points = useMemo(
@@ -63,7 +63,7 @@ export const AnalyticsChart: FC<{
           {
             label: metric.label,
             data: points.map((point) => point.value),
-            borderColor: '#612bd3',
+            borderColor: '#1E39D6',
             borderWidth: 2,
             // the fill fades over the chart area, known once the chart is laid out
             backgroundColor(context) {
@@ -85,7 +85,7 @@ export const AnalyticsChart: FC<{
             tension: 0.3,
             pointRadius: 0,
             pointHoverRadius: 4,
-            pointHoverBackgroundColor: '#612bd3',
+            pointHoverBackgroundColor: '#1E39D6',
             pointHoverBorderColor: dark ? '#1e1d1d' : '#ffffff',
             pointHoverBorderWidth: 2,
           },
@@ -118,7 +118,7 @@ export const AnalyticsChart: FC<{
               maxTicksLimit: 7,
               maxRotation: 0,
               callback(value) {
-                return dayjs(points[Number(value)]?.date).format('MMM D');
+                return dayjs(points[Number(value)]?.date).format('MM/DD/YY');
               },
             },
           },
@@ -140,7 +140,7 @@ export const AnalyticsChart: FC<{
           tooltip: {
             backgroundColor: dark ? '#1e1d1d' : '#ffffff',
             titleColor: dark ? '#ffffff' : '#000000',
-            bodyColor: dark ? '#9c9c9c' : '#777b7f',
+            bodyColor: dark ? '#8a93a5' : '#777b7f',
             borderColor: grid,
             borderWidth: 1,
             padding: 10,
@@ -149,7 +149,7 @@ export const AnalyticsChart: FC<{
             callbacks: {
               title(items) {
                 return dayjs(points[items[0]?.dataIndex]?.date).format(
-                  'ddd, MMM D, YYYY'
+                  'ddd, MM/DD/YY'
                 );
               },
               label(item) {
@@ -176,7 +176,7 @@ export const AnalyticsChart: FC<{
           <div className="text-textItemBlur">
             {t('analytics_peak', 'Peak {{value}} on {{date}}', {
               value: formatMetric(peak.value, metric),
-              date: dayjs(peak.date).format('MMM D'),
+              date: dayjs(peak.date).format('MM/DD/YY'),
             })}
           </div>
         )}

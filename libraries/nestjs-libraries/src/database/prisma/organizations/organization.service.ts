@@ -140,8 +140,8 @@ export class OrganizationService {
       try {
         await this._notificationsService.sendEmail(
           body.email,
-          `${user.name || user.email} invited you to join "${org.name}"`,
-          `${inviter} has invited you to join the "${org.name}" team.<br /><a href="${url}">Accept the invitation</a> to get started.<br />The link will expire in 2 days.`
+          `${user.name || user.email} Invited You to Join ${org.name}`,
+          `<span data-account=""></span><p>${inviter} has invited you to join the <strong>${org.name}</strong> team.</p><p><a href="${url}">Accept Invitation</a></p><p>The link expires in 2 days.</p>`
         );
       } catch (err) {
         console.error('Could not send the team invitation email:', err);
@@ -168,7 +168,7 @@ export class OrganizationService {
       body.email
     );
     if (!users.length) {
-      throw new HttpException('No Postiz account found for this email', 400);
+      throw new HttpException('No Afintrix account found for this email', 400);
     }
 
     if (users.length > 1) {
@@ -243,7 +243,7 @@ export class OrganizationService {
     try {
       await this._notificationsService.sendEmail(
         member.user.email,
-        'Your role has been changed',
+        'Your Role Has Been Changed',
         `Your role in the organization "${org.name}" has been changed to ${
           role === 'ADMIN' ? 'Admin' : 'User'
         }.`

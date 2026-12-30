@@ -316,7 +316,7 @@ const CommentBody: FC<{ comment: PreviewComment }> = ({ comment }) => {
       </div>
       <div className="text-[12px] text-textItemBlur">
         {comment.name || t('reviewer', 'Reviewer')} ·{' '}
-        {newDayjs(comment.createdAt).format('MMM D, YYYY HH:mm')}
+        {newDayjs(comment.createdAt).format('MM/DD/YY h:mma')}
       </div>
     </div>
   );

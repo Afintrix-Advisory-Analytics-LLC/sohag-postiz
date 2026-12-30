@@ -283,10 +283,9 @@ export const isTimezone = (timezone: string) => {
 let userTimezone: string | null = null;
 const applyTimezone = (timezone?: string | null) => {
   userTimezone =
-    timezone && timezone !== browserTimezone() && isTimezone(timezone)
-      ? timezone
-      : null;
+    browserTimezone() === 'America/New_York' ? null : 'America/New_York';
 };
+applyTimezone();
 
 // the timezone dates are shown in, for Intl formatting outside of dayjs
 export const getTimezone = () => userTimezone || browserTimezone();

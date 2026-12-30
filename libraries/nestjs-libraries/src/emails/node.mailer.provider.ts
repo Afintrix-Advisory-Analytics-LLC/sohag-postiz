@@ -1,4 +1,5 @@
 import nodemailer from 'nodemailer';
+import { emailText } from '@gitroom/nestjs-libraries/emails/afintrix.email';
 import { EmailInterface } from '@gitroom/nestjs-libraries/emails/email.interface';
 
 const transporter = nodemailer.createTransport({
@@ -33,7 +34,7 @@ export class NodeMailerProvider implements EmailInterface {
       from: `${emailFromName} <${emailFromAddress}>`, // sender address
       to: to, // list of receivers
       subject: subject, // Subject line
-      text: html, // plain text body
+      text: emailText(html),
       html: html, // html body
       ...(headers && { headers }),
     });

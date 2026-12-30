@@ -172,9 +172,9 @@ export const analyticsWidgetHtml = (frontendUrl: string) => `<!DOCTYPE html>
     var value = String(date);
     var parsed = new Date(value);
     if (isNaN(parsed.getTime())) return value;
-    var options = { month: 'short', day: 'numeric' };
+    var options = { timeZone: 'America/New_York', year: '2-digit', month: '2-digit', day: '2-digit' };
     if (/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(value)) options.timeZone = 'UTC';
-    return parsed.toLocaleDateString(undefined, options);
+    return parsed.toLocaleDateString('en-US', options);
   }
 
   // The day the platform counted the totals, when every metric is a single
@@ -480,7 +480,7 @@ export const analyticsWidgetHtml = (frontendUrl: string) => `<!DOCTYPE html>
   });
 
   request('ui/initialize', {
-    appInfo: { name: 'postiz-analytics', version: '1.0.0' },
+    appInfo: { name: 'afintrix-analytics', version: '1.0.0' },
     appCapabilities: {},
     protocolVersion: '2026-01-26',
   }).then(

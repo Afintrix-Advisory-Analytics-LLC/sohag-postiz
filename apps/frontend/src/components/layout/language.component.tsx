@@ -8,7 +8,6 @@ import {
 } from '@gitroom/react/translation/i18n.config';
 import i18next from 'i18next';
 import useCookie from 'react-use-cookie';
-import ReactCountryFlag from 'react-country-flag';
 import { List, Box, Group, Text } from '@mantine/core';
 import React, { useCallback } from 'react';
 import countries from 'i18n-iso-countries';
@@ -103,15 +102,7 @@ export const ChangeLanguageComponent = () => {
             key={language}
             onClick={() => handleLanguageChange(language)}
           >
-            <ReactCountryFlag
-              countryCode={getCountryCodeForFlag(language)}
-              svg
-              style={{
-                width: '1.5em',
-                height: '1.5em',
-              }}
-              title={language}
-            />
+            <span className="afx-lang">{language.toUpperCase()}</span>
             <Text weight={language === currentLanguage ? 'bold' : 'normal'}>
               {getLanguageName(language)}
             </Text>
@@ -135,22 +126,11 @@ export const LanguageComponent = () => {
   return (
     <div
       onClick={openModal}
-      className="rounded-full overflow-hidden h-[22px] w-[22px] relative cursor-pointer"
+      className="h-[22px] flex items-center cursor-pointer hover:text-newTextColor"
     >
-      <ReactCountryFlag
-        countryCode={getCountryCodeForFlag(currentLanguage)}
-        svg
-        style={{
-          width: '22px',
-          height: '22px',
-          position: 'absolute',
-          left: '50%',
-          top: '50%',
-          transform: 'translate(-50%, -50%)',
-          objectFit: 'cover',
-        }}
-        title={currentLanguage}
-      />
+      <span className="afx-lang" title={currentLanguage}>
+        {currentLanguage.toUpperCase()}
+      </span>
     </div>
   );
 };

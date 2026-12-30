@@ -144,7 +144,7 @@ export const TelegramProvider: FC<Web3ProviderInterface> = (props) => {
                   className={clsx(
                     'flex-1 cursor-pointer h-[40px] text-[14px] font-[500] border-b-[2px] transition-colors',
                     tab === m
-                      ? 'border-[#612BD3] text-textColor'
+                      ? 'border-[#1E39D6] text-textColor'
                       : 'border-transparent text-textColor opacity-60 hover:opacity-100'
                   )}
                   onClick={() => setTab(m)}
@@ -220,14 +220,14 @@ export const TelegramProvider: FC<Web3ProviderInterface> = (props) => {
                   >
                     <path
                       d="M12 3L22 20H2L12 3Z"
-                      fill="#FFC107"
-                      stroke="#FFC107"
+                      fill="#D5AA55"
+                      stroke="#D5AA55"
                       strokeWidth="2"
                       strokeLinejoin="round"
                     />
                     <path
                       d="M12 10V14.5M12 17.5V17.6"
-                      stroke="#1A1919"
+                      stroke="#131826"
                       strokeWidth="2"
                       strokeLinecap="round"
                     />

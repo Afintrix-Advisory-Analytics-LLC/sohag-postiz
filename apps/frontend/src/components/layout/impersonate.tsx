@@ -113,7 +113,7 @@ const ApplyCouponModal: FC<{ close: () => void }> = ({ close }) => {
         );
         return;
       }
-      toast.show(t('cancel_coupon_success', 'Coupon cancelled'));
+      toast.show(t('cancel_coupon_success', 'Coupon canceled'));
       await mutate();
     } finally {
       setCancelling(false);
@@ -483,7 +483,7 @@ const ChargesModal: FC<{ close: () => void }> = ({ close }) => {
                     </div>
                   </td>
                   <td className="p-[8px]">
-                    {new Date(charge.created * 1000).toLocaleDateString()}
+                    {fromUtc(charge.created * 1000).format('MM/DD/YY')}
                   </td>
                   <td className="p-[8px]">
                     ${(charge.amount / 100).toFixed(2)}{' '}
@@ -1097,9 +1097,9 @@ const CreditsUsage: FC<{ page: number; setPage: (page: number) => void }> = ({
           {data?.from && (
             <span className="font-[400] text-textItemBlur">
               {' '}
-              ({fromUtc(data.from).format('D MMM, YYYY')} -{' '}
+              ({fromUtc(data.from).format('MM/DD/YY')} -{' '}
               {data.to
-                ? fromUtc(data.to).format('D MMM, YYYY')
+                ? fromUtc(data.to).format('MM/DD/YY')
                 : t('now', 'now')}
               )
             </span>
@@ -1141,7 +1141,7 @@ const CreditsUsage: FC<{ page: number; setPage: (page: number) => void }> = ({
               {data.rows.map((row) => (
                 <tr key={row.id} className="border-b border-newTableBorder">
                   <td className="p-[8px] whitespace-nowrap">
-                    {fromUtc(row.createdAt).format('D MMM, YYYY HH:mm')}
+                    {fromUtc(row.createdAt).format('MM/DD/YY h:mma')}
                   </td>
                   <td className="p-[8px]">
                     {row.credits < 0
@@ -1285,7 +1285,7 @@ const GrantCreditsModal: FC = () => {
             className={clsx(
               'cursor-pointer px-[14px] h-[36px] text-[13px] font-[500] rounded-[8px] transition-colors',
               tab === m
-                ? 'bg-[#612BD3] text-white'
+                ? 'bg-[#1E39D6] text-white'
                 : 'bg-btnSimple text-customColor18 hover:bg-boxHover hover:text-textColor'
             )}
             onClick={() => setTab(m)}
@@ -1305,7 +1305,7 @@ const GrantCreditsModal: FC = () => {
               {t('current_period_started_on', 'Current period started on:')}{' '}
               <span className="font-[600]">
                 {granted?.periodStart
-                  ? fromUtc(granted.periodStart).format('D MMM, YYYY')
+                  ? fromUtc(granted.periodStart).format('MM/DD/YY')
                   : '-'}
               </span>
             </div>

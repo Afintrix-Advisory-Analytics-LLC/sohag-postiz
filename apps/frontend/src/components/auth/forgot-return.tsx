@@ -1,13 +1,13 @@
 'use client';
+
 import { useForm, SubmitHandler, FormProvider } from 'react-hook-form';
 import { useFetch } from '@gitroom/helpers/utils/custom.fetch';
 import Link from 'next/link';
-import { Button } from '@gitroom/react/form/button';
-import { Input } from '@gitroom/react/form/input';
 import { useMemo, useState } from 'react';
 import { classValidatorResolver } from '@hookform/resolvers/class-validator';
 import { ForgotReturnPasswordDto } from '@gitroom/nestjs-libraries/dtos/auth/forgot-return.password.dto';
-import { useT } from '@gitroom/react/translation/get.transation.service.client';
+import { AuthCard } from '@gitroom/frontend/components/auth/auth.card';
+import { AuthField } from '@gitroom/frontend/components/auth/auth.field';
 type Inputs = {
   password: string;
   repeatPassword: string;
@@ -15,8 +15,7 @@ type Inputs = {
 };
 export function ForgotReturn({ token }: { token: string }) {
   const [loading, setLoading] = useState(false);
-  const t = useT();
-  const [state, setState] = useState(false);
+  const [state, setState] = useState<'form' | 'done' | 'expired'>('form');
   const resolver = useMemo(() => {
     return classValidatorResolver(ForgotReturnPasswordDto);
   }, []);
@@ -38,71 +37,53 @@ export function ForgotReturn({ token }: { token: string }) {
         }),
       })
     ).json();
-    setState(true);
-    if (!reset) {
-      form.setError('password', {
-        type: 'manual',
-        message: t('password_reset_link_expired', 'Your password reset link has expired. Please try again.'),
-      });
-      return false;
-    }
+    setState(reset ? 'done' : 'expired');
     setLoading(false);
   };
   return (
-    <FormProvider {...form}>
-      <form onSubmit={form.handleSubmit(onSubmit)}>
-        <div>
-          <h1 className="text-3xl font-bold text-start mb-4 cursor-pointer">
-            {t('forgot_password_1', 'Forgot Password')}
-          </h1>
-        </div>
-        {!state ? (
-          <>
-            <div className="space-y-4 text-textColor">
-              <Input
+    <AuthCard
+      title="Set a New Password"
+      lead={
+        state === 'done'
+          ? 'Your password has been changed. You can now sign in with it.'
+          : state === 'expired'
+          ? 'This reset link has expired. Request a new one to continue.'
+          : undefined
+      }
+    >
+      <FormProvider {...form}>
+        <form onSubmit={form.handleSubmit(onSubmit)}>
+          {state === 'form' && (
+            <>
+              <AuthField
+                name="password"
                 label="New Password"
-                translationKey="label_new_password"
-                {...form.register('password')}
                 type="password"
-                placeholder={t('label_password', 'Password')}
+                autoComplete="new-password"
+                placeholder="Password"
               />
-              <Input
+              <AuthField
+                name="repeatPassword"
                 label="Repeat Password"
-                translationKey="label_repeat_password"
-                {...form.register('repeatPassword')}
                 type="password"
-                placeholder={t('label_repeat_password', 'Repeat Password')}
+                autoComplete="new-password"
+                placeholder="Repeat password"
               />
-            </div>
-            <div className="text-center mt-6">
-              <div className="w-full flex">
-                <Button type="submit" className="flex-1" loading={loading}>
-                  {t('change_password', 'Change Password')}
-                </Button>
-              </div>
-              <p className="mt-4 text-sm">
-                <Link href="/auth/login" className="underline cursor-pointer">
-                  {t('go_back_to_login', 'Go back to login')}
-                </Link>
-              </p>
-            </div>
-          </>
-        ) : (
-          <>
-            <div className="text-start mt-6">
-              {t(
-                'we_successfully_reset_your_password_you_can_now_login_with_your',
-                'We successfully reset your password. You can now login with your'
-              )}
-            </div>
-            <p className="mt-4 text-sm">
-              <Link href="/auth/login" className="underline cursor-pointer">
-                {t('go_back_to_login', 'Go back to login')}
-              </Link>
-            </p>
-          </>
-        )}
-      </form>
-    </FormProvider>
+              <button type="submit" className="afx-a-btn" disabled={loading}>
+                {loading ? 'Saving...' : 'Change password'}
+              </button>
+            </>
+          )}
+          {state === 'expired' && (
+            <Link href="/auth/forgot" className="afx-a-back">
+              Request a new link
+            </Link>
+          )}
+          <Link href="/auth/login" className="afx-a-back">
+            Back to sign in
+          </Link>
+        </form>
+      </FormProvider>
+    </AuthCard>
   );
 }

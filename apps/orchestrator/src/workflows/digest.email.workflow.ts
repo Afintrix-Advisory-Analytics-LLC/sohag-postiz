@@ -57,8 +57,8 @@ export async function digestEmailWorkflow({
         user.user.email,
         toSend.length === 1
           ? toSend[0].title
-          : `[Postiz] Your latest notifications`,
-        toSend.map((p) => p.message).join('<br/>'),
+          : 'Your Latest Notifications',
+        toSend.map((p) => `<p>${p.message}</p>`).join(''),
         'bottom'
       );
     }

@@ -26,7 +26,7 @@ export const CreationMethodBadge: FC<Props> = ({
       ? 'h-[12px] px-[4px] text-[7px]'
       : size === 'md'
       ? 'h-[22px] px-[10px] text-[12px]'
-      : 'h-[18px] px-[8px] text-[10px]';
+      : 'h-[18px] px-[8px] text-[11px]';
 
   return (
     <div
@@ -34,9 +34,9 @@ export const CreationMethodBadge: FC<Props> = ({
         'inline-flex items-center justify-center rounded-full text-white font-bold uppercase tracking-wide leading-none cursor-default',
         sizeClasses,
         creationMethod === 'WEB' && 'bg-[#6b7280]',
-        creationMethod === 'API' && 'bg-[#2563eb]',
-        creationMethod === 'MCP' && 'bg-[#9333ea]',
-        creationMethod === 'AUTOPOST' && 'bg-[#d97706]',
+        creationMethod === 'API' && 'bg-[#1E39D6]',
+        creationMethod === 'MCP' && 'bg-[#1E39D6]',
+        creationMethod === 'AUTOPOST' && 'bg-[#B45309]',
         creationMethod === 'CLI' && 'bg-[#0f766e]',
         className
       )}

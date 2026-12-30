@@ -83,7 +83,7 @@ export class ThreadsProvider extends SocialAbstract implements SocialProvider {
       return {
         type: 'bad-body',
         value:
-          "One of the media URLs is invalid or inaccessible, make sure it's being uploaded to Postiz first",
+          "One of the media URLs is invalid or inaccessible, make sure it's being uploaded to Afintrix first",
       };
     }
     if (body.includes('4279009')) {
@@ -812,7 +812,7 @@ export class ThreadsProvider extends SocialAbstract implements SocialProvider {
 
   @Plug({
     identifier: 'threads-autoPlugPost',
-    title: 'Auto plug post',
+    title: 'Auto Plug Post',
     description:
       'When a post reached a certain number of likes, add another post to it so you followers get a notification about your promotion',
     runEveryMilliseconds: 21600000,

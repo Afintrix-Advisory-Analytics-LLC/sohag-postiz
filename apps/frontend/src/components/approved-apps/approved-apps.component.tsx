@@ -7,7 +7,7 @@ import { Button } from '@gitroom/react/form/button';
 import { useToaster } from '@gitroom/react/toaster/toaster';
 import { deleteDialog } from '@gitroom/react/helpers/delete.dialog';
 import { useT } from '@gitroom/react/translation/get.transation.service.client';
-import { getTimezone } from '@gitroom/frontend/components/layout/set.timezone';
+import { newDayjs } from '@gitroom/frontend/components/layout/set.timezone';
 
 const useApprovedApps = () => {
   const fetch = useFetch();
@@ -64,7 +64,7 @@ export const ApprovedAppsComponent: FC = () => {
       <div className="text-customColor18">
         {t(
           'apps_you_have_authorized',
-          'Applications you have authorized to access your Postiz account.'
+          'Applications you have authorized to access your Afintrix account.'
         )}
       </div>
 
@@ -103,9 +103,7 @@ export const ApprovedAppsComponent: FC = () => {
                     )}
                     <div className="text-customColor18 text-[12px]">
                       {t('authorized_on', 'Authorized on')}{' '}
-                      {new Date(app.createdAt).toLocaleDateString(undefined, {
-                        timeZone: getTimezone(),
-                      })}
+                      {newDayjs(app.createdAt).format('MM/DD/YY')}
                     </div>
                   </div>
                 </div>

@@ -14,7 +14,7 @@ export const postsWidgetHtml = (frontendUrl: string) => `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="color-scheme" content="light dark" />
 <style>
-  /* the host's theme variables (MCP Apps hostContext.styles) first, Postiz
+  /* the host's theme variables (MCP Apps hostContext.styles) first, Afintrix
      colors when the host sends none. data-theme comes from hostContext.theme */
   :root { color-scheme: light; --fg: var(--color-text-primary, #0e0e0e); --muted: var(--color-text-secondary, #5d5d5d); --tile: var(--color-background-secondary, #f5f7f9); --line: var(--color-border-tertiary, #e7e9eb); --bad: var(--color-text-danger, #dc2626); --brand: #612bd3; --radius: var(--border-radius-xl, 12px); --font: var(--font-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif); --hover: color-mix(in srgb, var(--fg) 6%, transparent); --ring: color-mix(in srgb, var(--fg) 60%, transparent); }
   :root[data-theme="dark"] { color-scheme: dark; --fg: var(--color-text-primary, #ffffff); --muted: var(--color-text-secondary, #999999); --tile: var(--color-background-secondary, #1e1d1d); --line: var(--color-border-tertiary, #2b2b2b); --bad: var(--color-text-danger, #f87171); }
@@ -217,7 +217,7 @@ export const postsWidgetHtml = (frontendUrl: string) => `<!DOCTYPE html>
   }
   window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () { applyContext({}); });
 
-  function zone() { return typeof context.timeZone === 'string' && context.timeZone ? context.timeZone : undefined; }
+  function zone() { return 'America/New_York'; }
   function locale() { return typeof context.locale === 'string' && context.locale ? context.locale : undefined; }
   function zoneName() { return (zone() || Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC').split('_').join(' '); }
   // 12 or 24 hours, as the user's locale writes them; the words stay English
@@ -234,7 +234,7 @@ export const postsWidgetHtml = (frontendUrl: string) => `<!DOCTYPE html>
   // every date in the user's zone, the one the host gives, else the browser's
   function formatter(options, timeZone) {
     var settings = Object.assign({ timeZone: timeZone || zone() }, options);
-    if (options.hour) settings.hour12 = clock();
+    if (options.hour) settings.hour12 = true;
     var key = JSON.stringify(settings);
     if (!own(formatters, key)) {
       // a zone the browser doesn't know falls back to its own
@@ -250,11 +250,10 @@ export const postsWidgetHtml = (frontendUrl: string) => `<!DOCTYPE html>
     formatter({ year: 'numeric', month: 'numeric', day: 'numeric' }).formatToParts(date).forEach(function (part) { parts[part.type] = part.value; });
     return Date.UTC(Number(parts.year), Number(parts.month) - 1, Number(parts.day)) / 86400000;
   }
-  function time(date) { return format(date, { hour: 'numeric', minute: '2-digit' }); }
+  function time(date) { return format(date, { hour: 'numeric', minute: '2-digit', hour12: true }).toLowerCase().split(' ').join('').split('\u202f').join(''); }
   function dateLabel(date, weekday, timeZone) {
-    var options = { month: 'short', day: 'numeric' };
+    var options = { year: '2-digit', month: '2-digit', day: '2-digit' };
     if (weekday) options.weekday = 'short';
-    if (format(date, { year: 'numeric' }, timeZone) !== format(new Date(), { year: 'numeric' }, timeZone)) options.year = 'numeric';
     return format(date, options, timeZone);
   }
   function relative(date) {
@@ -738,7 +737,7 @@ export const postsWidgetHtml = (frontendUrl: string) => `<!DOCTYPE html>
 
   applyContext({});
   request('ui/initialize', {
-    appInfo: { name: 'postiz-posts', version: '1.1.0' },
+    appInfo: { name: 'afintrix-posts', version: '1.1.0' },
     // the spec asks the view to say which display modes it can show
     appCapabilities: { availableDisplayModes: ['inline', 'fullscreen'] },
     protocolVersion: '2026-01-26',

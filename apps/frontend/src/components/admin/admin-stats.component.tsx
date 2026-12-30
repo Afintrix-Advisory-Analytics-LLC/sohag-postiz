@@ -2,6 +2,8 @@
 
 import React, { FC, useCallback, useState } from 'react';
 import useSWR from 'swr';
+import dayjs from 'dayjs';
+import '@gitroom/frontend/components/layout/set.timezone';
 import { useFetch } from '@gitroom/helpers/utils/custom.fetch';
 import { useUser } from '@gitroom/frontend/components/layout/user.context';
 import { Button } from '@gitroom/react/form/button';
@@ -156,8 +158,8 @@ export const AdminStatsComponent: FC = () => {
         <div className="text-[20px] font-[600]">Admin Stats</div>
         {data && (
           <div className="text-[13px] opacity-70">
-            {new Date(data.from).toLocaleDateString()} —{' '}
-            {new Date(data.to).toLocaleDateString()}
+            {dayjs.utc(data.from).format('MM/DD/YY')} —{' '}
+            {dayjs.utc(data.to).format('MM/DD/YY')}
           </div>
         )}
       </div>

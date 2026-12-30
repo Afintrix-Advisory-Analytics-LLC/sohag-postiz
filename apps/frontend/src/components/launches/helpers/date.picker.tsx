@@ -109,7 +109,7 @@ export const DatePickerPanel: FC<{
             {t('date', 'Date')}
           </div>
           <div className="flex-1 h-[52px] px-[16px] flex items-center rounded-[10px] border border-newColColor bg-newBgColorInner text-[14px]">
-            {date.format('ddd, D MMMM')}
+            {date.format('ddd, MM/DD/YY')}
           </div>
         </div>
         <div className="bg-newSettings rounded-[12px] px-[16px] py-[12px] mb-[24px]">
@@ -158,7 +158,7 @@ export const DatePickerPanel: FC<{
                   : modifiers.outside
                   ? '!text-newTextColor/20 !font-[400]'
                   : dayjs(day).isSame(toPickerDate(newDayjs()), 'day')
-                  ? '!text-[#FC69FF] !font-[600]'
+                  ? '!text-[#1E39D6] !font-[600]'
                   : '!text-textItemBlur !font-[400]'
               )
             }
@@ -297,10 +297,10 @@ export const DatePicker: FC<{
         <CalendarIcon />
       </div>
       <div className="cursor-pointer mobile:hidden">
-        {date.format(isUSCitizen() ? 'MM/DD/YYYY hh:mm A' : 'DD/MM/YYYY HH:mm')}
+        {date.format(isUSCitizen() ? 'MM/DD/YY h:mma' : 'MM/DD/YY h:mma')}
       </div>
       <div className="cursor-pointer hidden mobile:block truncate">
-        {date.format(isUSCitizen() ? 'MMM D, h:mm A' : 'D MMM, HH:mm')}
+        {date.format(isUSCitizen() ? 'MM/DD/YY h:mma' : 'D MMM, HH:mm')}
       </div>
       {open && (
         <div

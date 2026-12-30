@@ -494,7 +494,7 @@ export class IntegrationService {
     await this._notificationService.inAppNotification(
       orgId,
       `Could not refresh your ${integration.providerIdentifier} channel`,
-      `Could not refresh your ${integration.providerIdentifier} channel ${err}. Please go back to the system and connect it again ${process.env.FRONTEND_URL}/launches`,
+      `Could not refresh your ${integration.providerIdentifier} channel${err ? `: ${err}` : ''}. Please connect it again: ${process.env.FRONTEND_URL}/launches`,
       true,
       false,
       'info'
@@ -801,7 +801,7 @@ export class IntegrationService {
     return { success: !failed.length, failed };
   }
 
-  // Connect links (public API): the link opens a Postiz page that explains what
+  // Connect links (public API): the link opens a Afintrix page that explains what
   // connecting the channel means, and only from there the person is sent to
   // the platform. Like the invite links of the dashboard, only providers that
   // connect with a plain redirect can be linked.
